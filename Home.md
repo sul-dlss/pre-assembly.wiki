@@ -1,6 +1,6 @@
 # Background
 
-Preassembly requires familiarity with SUL-DLSS accessioning practices, including preparation of content on one of the mounted drives available the system.  The app allows users to enqueue two related but distinct pieces of functionality:
+Preassembly requires familiarity with SUL-DLSS accessioning practices, including preparation of content on one of the [mounted drives](https://consul.stanford.edu/pages/viewpage.action?title=Content+Mount+Paths&spaceKey=CollAcc) available the system.  The app allows users to enqueue two related but distinct pieces of functionality:
 * Discovery Report Job
 * Run Preassembly Job
 
