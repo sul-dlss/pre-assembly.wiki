@@ -60,4 +60,7 @@ The druid column contains the druid for each object, while the object column con
   {druid},{folderName}
   {druid},{folderName}
 ```
+5. The application user interface:
+
+
 ## Advanced Uses
