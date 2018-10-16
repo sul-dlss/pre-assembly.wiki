@@ -1,6 +1,12 @@
-# Background
+## Overview
 
-Preassembly requires familiarity with SUL-DLSS accessioning practices, including preparation of content on one of the [mounted drives](https://consul.stanford.edu/pages/viewpage.action?title=Content+Mount+Paths&spaceKey=CollAcc) available the system.  The app allows users to enqueue two related but distinct pieces of functionality:
+Welcome to the Preassembly Application!
+
+For users of the application, please consult the user documentation listed in the sidebar.
+
+Preassembly requires familiarity with SUL-DLSS accessioning practices, including preparation of content on one of the [mounted drives](https://consul.stanford.edu/pages/viewpage.action?title=Content+Mount+Paths&spaceKey=CollAcc) available to the system.  
+
+The application allows users to enqueue two related but distinct pieces of functionality:
 * Discovery Report Job
 * Run Preassembly Job
 
