@@ -21,7 +21,8 @@ There is only one supported method for staging of content on these storage mount
 
 And within each content folder, every object should have its own sub-folder (in the example below, these are named by druid - and each sub-folder can contain one or many files in a flat directory structure).
 
-```/{stagingMount}/{projectFolder}/{content}/
+```
+/{stagingMount}/{projectFolder}/{content}/
 ├── jh486mk1405
 │   └── ErbWE.tif
 ├── manifest.csv
@@ -41,7 +42,8 @@ And within each content folder, every object should have its own sub-folder (in 
 
 In addition to the object sub-folders, every content directory must contain a _manifest.csv_ file with two columns with the column headings: druid | object . An example would be:
 
-```  druid,object
+```  
+  druid,object
   mw438sy2326,mw438sy2326
   sv928qy8859,sv928qy8859
   jh486mk1405,jh486mk1405
@@ -53,7 +55,8 @@ In addition to the object sub-folders, every content directory must contain a _m
 
 The druid column contains the druid for each object, while the object column contains the name of the object sub-folder associated with that druid. In this example, since the folders are named with the druid, it looks a little confusing. To be more generic about it, the model is:
 
-```  druid,object
+```  
+  druid,object
   {druid},{folderName}
   {druid},{folderName}
 ```
