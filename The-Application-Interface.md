@@ -1,0 +1,41 @@
+### The Application Interface
+
+* Now that all of your content is registered and staged, it's time to go to [[https://sul-preassembly-prod.stanford.edu](the application)].
+
+[[https://raw.githubusercontent.com/wiki/sul-dlss/pre-assembly/images/Screenshot%202018-10-16%2013.53.10.png]]
+
+* When you first arrive on the main page of the application, you are presented with a form on the left-hand side of the screen and a job history on the right-hand side of the screen.
+
+#### The Job Form
+
+[[https://raw.githubusercontent.com/wiki/sul-dlss/pre-assembly/images/Screenshot%202018-10-16%2015.19.21.png]]
+
+* To prepare a job, there are only six pieces of information needed
+	* `Project name` [required]
+		* This must be unique for a specific user, but does not need to be universally unique. You will get an error if you have already submitted a job with an identical name
+		* Hint: It's often easiest to use the accessioning ticket number for the Project Name - and makes it easier for the accessioning manager to track your job
+	* `Job type` [required]
+		* You must always start with the `Discovery Report` in order to make sure that your job is valid and able to be accessioned
+		* After the Discovery Report comes back with no errors (this might take several tries), then the `Pre Assembly Run` option can be chosen, but there is another way to do that which we will address later.
+	* `Content structure` [required]
+		* Note: this is not a perfect match to what is offered on the Argo registration screen
+			* `Simple Image` is for any non-book-like image materials
+			* `Simple Book` covers book-like materials
+			* `Book as Image` is for book-like materials that should not be paginated
+			* `File` is for objects that should be file-download only
+			* `Media` is for material that should be presented in the embedded streaming viewer (audio or visual)
+		* If your content doesn't easily fit into one of these categories, please consult with the Accessioning Manager before accessioning the content.
+	* `Bundle dir` [required]
+		* The bundle directory is where your content is stored - this will always take the form `/{storageMount}/{projectDirectory}/{contentDirectory}`
+			* Note the preceding slash in the above model
+	* `Staging style symlink` [optional]
+		* For some projects (like media, or datasets), the file sizes will be so large that it is helpful to symlink to the content rather than copying tehm into the accessioning system (the content does eventually get copied in for preservation and shelving, but symlinks to large files can help in earlier steps of the process).
+		* Most book and image projects will not require this option.
+		* If you have questions about whether it is better to symlink or not for your content, please contact the Accessioning Manager.
+	* `Content metadata creation` [required]
+		* `Default` puts each file in a separate resource in the digital object
+		* `Filename` bundles files with the same filename but different extensions into a single resource (for instance foo.tif and foo.jp2), so this is the preferred method for image and book projects
+		* `SMPL` uses a special SMPL manifest to organize the content into custom resource dispositions
+		
+* Once you have filled out the form correctly and clicked the `Submit` button, a job will be created and will appear in the right-hand `Recent jobs` column.
+* You can refresh the page, impatiently, to see if your job status changes from `not done` to `done` OR you can just walk away... the system will email you when your report (or preassembly run) is complete.
