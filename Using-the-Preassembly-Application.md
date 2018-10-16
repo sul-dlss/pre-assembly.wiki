@@ -35,7 +35,7 @@ And within each content folder, every object should have its own sub-folder (in 
 ├── ww805gw8199
 │   └── RobertsCE.tif
 └── yg789dz9935
-    └── RobertsCET.tif```
+    └── RobertsCET.tif
 
 In addition to the object sub-folders, every content directory must contain a `manifest.csv` file with two columns with the column headings: druid | object . An example would be:
 
