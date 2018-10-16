@@ -21,10 +21,15 @@ There is only one supported method for staging of content on these storage mount
 
 And within each content folder, every object should have its own sub-folder (in the example below, these are named by druid - and each sub-folder can contain one or many files in a flat directory structure).
 > `├── jh486mk1405`
+
 > `│   └── ErbWE.tif`
+
 > `├── manifest.csv`
+
 > `├── mw438sy2326`
+
 > `│   └── AkremiF.tif`
+
 > `├── sv928qy8859`
 > `│   └── BerrySmithJ.tif`
 > `├── vb063xr4527`
