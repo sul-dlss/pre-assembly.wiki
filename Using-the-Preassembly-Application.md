@@ -20,26 +20,22 @@ There is only one supported method for staging of content on these storage mount
 /{stagingMount}/{projectFolder}/{content}/
 
 And within each content folder, every object should have its own sub-folder (in the example below, these are named by druid - and each sub-folder can contain one or many files in a flat directory structure).
-> `├── jh486mk1405`
-
-> `│   └── ErbWE.tif`
-
-> `├── manifest.csv`
-
-> `├── mw438sy2326`
-
-> `│   └── AkremiF.tif`
-
-> `├── sv928qy8859`
-> `│   └── BerrySmithJ.tif`
-> `├── vb063xr4527`
-> `│   └── RoachJM.tif`
-> `├── vz805mb3344`
-> `│   └── ShillinglawDT.tif`
-> `├── ww805gw8199`
-> `│   └── RobertsCE.tif`
-> `└── yg789dz9935`
->     `└── RobertsCET.tif`
+```bookplates/content1018
+├── jh486mk1405
+│   └── ErbWE.tif
+├── manifest.csv
+├── mw438sy2326
+│   └── AkremiF.tif
+├── sv928qy8859
+│   └── BerrySmithJ.tif
+├── vb063xr4527
+│   └── RoachJM.tif
+├── vz805mb3344
+│   └── ShillinglawDT.tif
+├── ww805gw8199
+│   └── RobertsCE.tif
+└── yg789dz9935
+    └── RobertsCET.tif```
 
 In addition to the object sub-folders, every content directory must contain a `manifest.csv` file with two columns with the column headings: druid | object . An example would be:
 
