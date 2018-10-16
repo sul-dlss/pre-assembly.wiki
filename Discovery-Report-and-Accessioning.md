@@ -26,4 +26,4 @@
 
 * But it does show you if there are any errors in a job. If you see any errors, please contact the Accessioning Manager to troubleshoot further.
 
-* However, the easiest way to track the progress of your content at this point is in [[https://argo.stanford.edu](Argo)]
+* However, the easiest way to track the progress of your content at this point is in [[Argo](https://argo.stanford.edu)]
