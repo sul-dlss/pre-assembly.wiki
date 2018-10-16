@@ -1,5 +1,5 @@
 * User Documentation
-** Getting Started
+* * Getting Started
 ** Content Registration
 ** Content Staging
 ** Creating A Manifest
