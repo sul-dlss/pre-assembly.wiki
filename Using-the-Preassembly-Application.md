@@ -17,10 +17,11 @@
 3. Content that is going to be staged with this application needs to be made available on storage mount to which the accessioning system has access. The full list of storage mounts for accessioning can be found at [[content mount paths](https://consul.stanford.edu/display/CollAcc/Content+Mount+Paths)].
 
 There is only one supported method for staging of content on these storage mounts, and all projects (regardless of whether they are image, book, or media projects) should follow this pattern:
-/{stagingMount}/{projectFolder}/{content}/
+`/{stagingMount}/{projectFolder}/{content}/`
 
 And within each content folder, every object should have its own sub-folder (in the example below, these are named by druid - and each sub-folder can contain one or many files in a flat directory structure).
-```bookplates/content1018
+
+```/{stagingMount}/{projectFolder}/{content}/
 ├── jh486mk1405
 │   └── ErbWE.tif
 ├── manifest.csv
@@ -36,9 +37,9 @@ And within each content folder, every object should have its own sub-folder (in 
 │   └── RobertsCE.tif
 └── yg789dz9935
     └── RobertsCET.tif
+```
 
-
-In addition to the object sub-folders, every content directory must contain a `manifest.csv` file with two columns with the column headings: druid | object . An example would be:
+In addition to the object sub-folders, every content directory must contain a _manifest.csv_ file with two columns with the column headings: druid | object . An example would be:
 
 ```  druid,object
   mw438sy2326,mw438sy2326
@@ -48,12 +49,12 @@ In addition to the object sub-folders, every content directory must contain a `m
   ww805gw8199,ww805gw8199
   yg789dz9935,yg789dz9935
   vz805mb3344,vz805mb3344
-
+```
 
 The druid column contains the druid for each object, while the object column contains the name of the object sub-folder associated with that druid. In this example, since the folders are named with the druid, it looks a little confusing. To be more generic about it, the model is:
 
-  druid,object
+```  druid,object
   {druid},{folderName}
   {druid},{folderName}
-
+```
 ## Advanced Uses
