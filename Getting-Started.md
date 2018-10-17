@@ -5,7 +5,7 @@
 
 * To become a member of the accessioning workgroup, please email dlss-accessioning-team@lists.stanford.edu with your name and SUNet ID, department within the library, and reason for needing access to the application. 
 
-* You will also need workgroup access to Argo, so if you do not already have that please specify that.
+* You will also need workgroup access to Argo, so if you do not already have that please specify when you request membership in the accessioning workgroup.
 
 ### Overview of Basic Workflow
 * Contact the accessioning manager to make sure that you have the appropriate permissions to use this application and have received training
