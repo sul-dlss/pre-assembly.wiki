@@ -1,9 +1,11 @@
-Content that is going to be staged with this application needs to be made available on storage mount to which the accessioning system has access. The full list of storage mounts for accessioning can be found at [[content mount paths](https://consul.stanford.edu/display/CollAcc/Content+Mount+Paths)].
+### Staging Content
 
- There is only one supported method for staging of content on these storage mounts, and all projects (regardless of whether they are image, book, or media projects) should follow this pattern:
+* Content that is going to be staged with this application needs to be made available on storage mount to which the accessioning system has access. The full list of storage mounts for accessioning can be found on Consul at: [content mount paths](https://consul.stanford.edu/display/CollAcc/Content+Mount+Paths).
+
+* There is only one supported method for staging of content on these storage mounts, and all projects (regardless of whether they are image, book, or media projects) should follow this pattern:
 `/{stagingMount}/{projectFolder}/{content}/`
 
- And within each content folder, every object should have its own sub-folder (in the example below, these are named by druid - and each sub-folder can contain one or many files in a flat directory structure).
+* And within each content folder, every object should have its own sub-folder (in the example below, these are named by druid - and each sub-folder can contain one or many files in a flat directory structure).
 
 ```
 /{stagingMount}/{projectFolder}/{content}/

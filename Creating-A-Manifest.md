@@ -1,4 +1,6 @@
-In addition to the object sub-folders, every content directory must contain a _manifest.csv_ file with two columns with the column headings: druid | object . An example would be:
+### Creating A Manifest
+
+* In addition to the object sub-folders, every content directory must contain a _manifest.csv_ file with two columns, with the column headings: druid | object . An example would be:
 
 ```  
   druid,object
@@ -11,10 +13,13 @@ In addition to the object sub-folders, every content directory must contain a _m
   vz805mb3344,vz805mb3344
 ```
 
-The druid column contains the druid for each object, while the object column contains the name of the object sub-folder associated with that druid. In this example, since the folders are named with the druid, it looks a little confusing. To be more generic about it, the model is:
+* The druid column contains the druid for each object, while the object column contains the name of the object sub-folder associated with that druid. In this example, since the folders are named with the druid, it looks a little confusing. To be more generic about it, the model is:
 
 ```  
   druid,object
   {druid},{folderName}
   {druid},{folderName}
 ```
+
+* The purpose of this manifest is to allow the code to match up the digital record (via the druid) with the staged content. Any data entry errors in the manifest will cause an error in the Discovery Report process.
+	* Hint: avoid blank lines and hidden formatting characters in your manifest for best results.

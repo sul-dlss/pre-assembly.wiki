@@ -1,5 +1,7 @@
 ### Navigating the Discovery Report and Starting Accessioning
 
+#### The Discovery Report
+
 * When your discovery report has completed running, the system will email with you a link. Depending on the number of objects and files in your job, the report can take minutes or many hours to generate. Please wait for a job to complete before running it again - if you have questions about how long a report is taking to complete, please contact the Accessioning Manager who can help determine if something has gone awry.
 
 * The email you receive will look something like this: [[https://raw.githubusercontent.com/wiki/sul-dlss/pre-assembly/images/Screenshot%202018-10-16%2015.53.52.png]]
@@ -17,6 +19,8 @@
 * In the example above, there are no errors, and we see how many and what type of files are being included in the run. We also get a sense of overall preservation storage size.
 
 * If there ARE errors, please correct those and re-run the Discovery Report (choose the `New Discovery Report` option to re-run the report on the same project): [[https://raw.githubusercontent.com/wiki/sul-dlss/pre-assembly/images/Screenshot%202018-10-16%2015.48.21.png]]
+
+#### Starting Accessioning
 
 * When you get to a point where the Discovery Report shows zero errors, it is time to `Run Preassembly`. Simply click the `Run Preassembly` button, which will start a background job which can take anywhere from minutes to days to complete, depending on the amount of content you're accessioning.
 

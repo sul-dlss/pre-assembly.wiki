@@ -1,6 +1,6 @@
 ### The Application Interface
 
-* Now that all of your content is registered and staged, it's time to go to [[https://sul-preassembly-prod.stanford.edu](the application)].
+* Now that all of your content is registered and staged, it's time to go to [the application](https://sul-preassembly-prod.stanford.edu).
 
 [[https://raw.githubusercontent.com/wiki/sul-dlss/pre-assembly/images/Screenshot%202018-10-16%2013.53.10.png]]
 
@@ -28,6 +28,7 @@
 	* `Bundle dir` [required]
 		* The bundle directory is where your content is stored - this will always take the form `/{storageMount}/{projectDirectory}/{contentDirectory}`
 			* Note the preceding slash in the above model
+			* Your {storageMount} value *must* be in the pre-approved list described elsewhere or you will get an almost immediate error
 	* `Staging style symlink` [optional]
 		* For some projects (like media, or datasets), the file sizes will be so large that it is helpful to symlink to the content rather than copying tehm into the accessioning system (the content does eventually get copied in for preservation and shelving, but symlinks to large files can help in earlier steps of the process).
 		* Most book and image projects will not require this option.
