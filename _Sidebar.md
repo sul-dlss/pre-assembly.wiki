@@ -1,4 +1,4 @@
-* ## User Documentation
+## User Documentation
   * [Getting Started](https://github.com/sul-dlss/pre-assembly/wiki/Getting-Started)
   * [Content Registration](https://github.com/sul-dlss/pre-assembly/wiki/Content-Registration)
   * [Content Staging](https://github.com/sul-dlss/pre-assembly/wiki/Content-Staging)
