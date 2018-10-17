@@ -6,5 +6,5 @@
 
 * In order to do this, it is recommended that you verify the files that have been accessioned before you remove the content from the server. While an object might look "done" we prefer to compare the checksums of the files to make sure that what was preserved matches what you meant to accession.
 	* For a few objects, you can get the checksums from the individual objects in Argo (from the contentMetadata datastream)
-	* For a large number of objects, please file a ticket in the Accessioning JIRA project requesting an md5 checksum for your content
-		* Make sure to include a list of druids that you need information about (in a single csv file, one druid per line)
+	* For a large number of objects, please file a ticket in the Accessioning JIRA project requesting an md5 checksum report for your content
+		* Make sure to include the list of druids that you need information about (in a single csv file, one druid per line)

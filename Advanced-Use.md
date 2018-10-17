@@ -1,5 +1,7 @@
 ### Advanced Use
 
+#### Replacing Accessioned Content
+
 The Preassembly Tool can also be used to remediate already-accessioned materials, in certain instances where *all* of the content is meant to be replaced entirely.
 
 In order to do this: 
