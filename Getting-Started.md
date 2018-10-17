@@ -7,6 +7,8 @@
 
 * You will also need workgroup access to Argo, so if you do not already have that please specify when you request membership in the accessioning workgroup.
 
+[[https://raw.githubusercontent.com/wiki/sul-dlss/pre-assembly/images/Screenshot%202018-10-17%2016.50.26.png]]
+
 ### Overview of Basic Workflow
 * Contact the accessioning manager to make sure that you have the appropriate permissions to use this application and have received training
 * Register your content in Argo before beginning work in this application [see Argo registration instructions]
