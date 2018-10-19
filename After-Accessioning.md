@@ -4,7 +4,7 @@
 
 * After the accessioning process finishes, you have a few final responsibilities: to report to the content owners or stakeholders, to close the accessioning ticket, and to remove your accessioned content from the storage server.
 
-* Reporting to content owners and stakeholders can be formal (an email copying [which lists?]) or informal, depending on the context of the job.
+* Reporting to content owners and stakeholders can be formal (an email copying relevant project and departmental lists) or informal, depending on the context of the job.
 
 * Closing the accessioning ticket is an important step - don't forget!
 
