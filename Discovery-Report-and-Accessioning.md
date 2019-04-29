@@ -31,3 +31,6 @@
 * But it does show you if there are any errors in a job. If you see any errors, please contact the Accessioning Manager to troubleshoot further.
 
 * However, the easiest way to track the progress of your content at this point is in [Argo](https://argo.stanford.edu)
+
+### More advanced monitoring
+The system has background workers that are doing the jobs of discovery and pre-assembly for you. If you ever wonder why a job is taking a particularly long time, or if it has failed entirely, you can visit: [https://sul-preassembly-prod.stanford.edu/resque/overview](https://sul-preassembly-prod.stanford.edu/resque/overview) . This page will show you how many workers are working, which jobs are in queue, and a long list of failed jobs as well.
