@@ -6,5 +6,6 @@
   * [The Application Interface](https://github.com/sul-dlss/pre-assembly/wiki/The-Application-Interface)
   * [Running the Discovery Report and Preassembly Jobs](https://github.com/sul-dlss/pre-assembly/wiki/Discovery-Report-and-Accessioning)
   * [What Happens After My Job Completes?](https://github.com/sul-dlss/pre-assembly/wiki/After-Accessioning)
+  * [My-Job-Seems-to-Be-Taking-A-Really-Long-Time-(like...-days!)](https://github.com/sul-dlss/pre-assembly/wiki/My-Job-Seems-to-Be-Taking-A-Really-Long-Time)
   * [My files did not show up on the PURL as expected](https://github.com/sul-dlss/pre-assembly/wiki/My-files-did-not-show-up-on-the-PURL-as-expected)
   * [Advanced Use](https://github.com/sul-dlss/pre-assembly/wiki/Advanced-Use)
