@@ -25,3 +25,5 @@
 	* Hint: avoid blank lines and hidden formatting characters in your manifest for best results.
 	* Another hint: Make sure to save your manifest as a plain UTF-8 csv - we have found that other formats (Macintosh Comma Separated, MS-DOS Comma Separated, files containing Windows-formatted line breaks, etc.) can cause problems.
 > **TIP: Because of the issues above, some users have found it helpful to create their manifests in Google Sheets rather than in Excel**
+
+* It is also possible to generate the manifest from a list of druids via the command line. With a file called druids.txt containing one druid per line in the current folder: `sed 's/\(^.*$\)/\1,\1/' <druids.txt  >>content/manifest.csv` This will generate a file called `manifest.csv` within the `content` folder, but without the `druid,object` header, which needs to be added to the file manually.
