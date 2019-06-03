@@ -25,3 +25,11 @@
 └── yg789dz9935
     └── RobertsCET.tif
 ```
+
+* To prepare content from the command line on the mounted drive, create two files in the folder that contains the content folder, either by uploading them or by using a command-line text editor such as `nano`. The first file should be called `druids.txt` and contain a list of the druids being prepared, one per line. The second should be called `filenames.txt` and contain one druid-filename pair per line, separated by a tab.
+
+    - To create the sub-folders:
+`while read druid; do mkdir content/"$druid"; done <druids.txt`
+
+    - To move the files from the content directory into the corresponding druid directories, substitute the file path to the content folder in the following:
+`while read druid filename; do mv /{stagingMount}/{projectFolder}/{content}/"$filename" content/"$druid"; done <filenames.txt`
