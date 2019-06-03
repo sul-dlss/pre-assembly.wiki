@@ -7,6 +7,8 @@
 
 * You will also need workgroup access to Argo, so if you do not already have that please specify when you request membership in the accessioning workgroup.
 
+* Communications are managed through the sdr-accesseers mailing list. If you are going to be adding materials to the Stanford Digital Repository through this application, please subscribe to the list [here](https://mailman.stanford.edu/mailman/listinfo/sdr-accessioneers)
+
 [[https://raw.githubusercontent.com/wiki/sul-dlss/pre-assembly/images/Screenshot%202018-10-17%2016.50.26.png]]
 
 ### Overview of Basic Workflow
