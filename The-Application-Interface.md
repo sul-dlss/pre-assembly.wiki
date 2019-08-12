@@ -36,7 +36,7 @@
 	* `Content metadata creation` [required]
 		* `Default` puts each file in a separate resource in the digital object
 		* `Filename` bundles files with the same filename but different extensions into a single resource (for instance foo.tif and foo.jp2), so this is the preferred method for image and book projects
-		* `SMPL` uses a special SMPL manifest to organize the content into custom resource dispositions
+		* `Media` uses a special Media manifest to organize the content into custom resource dispositions
 		
 * Once you have filled out the form correctly and clicked the `Submit` button, a job will be created and will appear in the right-hand `Recent jobs` column.
 * You can refresh the page, impatiently, to see if your job status changes from `not done` to `done` OR you can just walk away... the system will email you when your report (or preassembly run) is complete.
