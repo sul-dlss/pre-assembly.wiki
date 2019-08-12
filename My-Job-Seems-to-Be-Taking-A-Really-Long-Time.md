@@ -16,6 +16,6 @@ If your job is no longer running, then you will want to check the list of "faile
 
 In this case, the two failed jobs were caused by a manifest that was lacking `druid` and `object` columns and by the inclusion of a filename `rename.csv` in the `druid` column of the manifest.
 
-File names - specifically, [unacceptable characters in SDR file names](https://consul.stanford.edu/display/chimera/Character+set+constraints+for+SDR+file+names) - are another source of errors. Looking at the list of failed jobs, you might encounter such as: undefined method `fetch' for nil:NilClass. Check your file names for single quotes or spaces, especially if you are running a job "SMPL" style, which requires a separate file manifest.  
+File names - specifically, [unacceptable characters in SDR file names](https://consul.stanford.edu/display/chimera/Character+set+constraints+for+SDR+file+names) - are another source of errors. Looking at the list of failed jobs, you might encounter such as: undefined method `fetch' for nil:NilClass. Check your file names for single quotes or spaces, especially if you are running a job "Media" style, which requires a separate file manifest.  
 
 ![fetch error message](https://user-images.githubusercontent.com/1029087/59131625-b67ebd80-8927-11e9-80a1-d4b86ccc11b6.png)
