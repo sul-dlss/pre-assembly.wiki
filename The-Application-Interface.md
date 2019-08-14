@@ -24,6 +24,7 @@
 			* `Book as Image` is for book-like materials that should not be paginated
 			* `File` is for objects that should be file-download only
 			* `Media` is for material that should be presented in the embedded streaming viewer (audio or visual)
+            * `3d` is for 3d objects
 		* If your content doesn't easily fit into one of these categories, please consult with the Accessioning Manager before accessioning the content.
 	* `Bundle dir` [required]
 		* The bundle directory is where your content is stored - this will always take the form `/{storageMount}/{projectDirectory}/{contentDirectory}`
