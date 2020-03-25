@@ -8,9 +8,9 @@
 
 #### The Job Form
 
-[[https://raw.githubusercontent.com/wiki/sul-dlss/pre-assembly/images/Screenshot%202018-10-16%2015.19.21.png]]
+[[https://user-images.githubusercontent.com/8975583/77581842-ab3b5500-6e9b-11ea-8e79-f51c8ed66a1e.png]]
 
-* To prepare a job, there are only six pieces of information needed
+* To prepare a job, there are only seven pieces of information needed
 	* `Project name` [required]
 		* This must be unique for a specific user, but does not need to be universally unique. You will get an error if you have already submitted a job with an identical name
 		* Hint: It's often easiest to use the accessioning ticket number for the Project Name - and makes it easier for the accessioning manager to track your job
@@ -38,6 +38,9 @@
 		* `Default` puts each file in a separate resource in the digital object
 		* `Filename` bundles files with the same filename but different extensions into a single resource (for instance foo.tif and foo.jp2), so this is the preferred method for image and book projects
 		* `Media` uses a special Media manifest to organize the content into custom resource dispositions
+	* `Preserve, Shelve, Publish Settings` [required]
+		* `Default` uses the publish, shelve, and preserve settings that are appropriate to most pre-assembly projects. These settings generally distinguish "access" files from "preservation master" files based on file type and only make the access files available on the Purl. Note that if using the `media` content type, you should use this setting: it will not affect the settings in your `media_manifest.csv` file. 
+		* `Preserve=Yes, Shelve=Yes, Publish=Yes` will make all files in your pre-assembly job available from the Purl as well as send them to preservation storage. Only use this setting if you know that the default settings will not be appropriate for your pre-assembly job, and that all files in the job should be made available online. If in doubt about whether to use this setting, please contact the Repository Manager.
 		
 * Once you have filled out the form correctly and clicked the `Submit` button, a job will be created and will appear in the right-hand `Recent jobs` column.
 * You can refresh the page, impatiently, to see if your job status changes from `not done` to `done` OR you can just walk away... the system will email you when your report (or preassembly run) is complete.
