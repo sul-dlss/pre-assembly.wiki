@@ -31,9 +31,8 @@
 			* Note the preceding slash in the above model
 			* Your {storageMount} value *must* be in the pre-approved list described elsewhere or you will get an almost immediate error
 	* `Staging style symlink` [optional]
-		* For some projects (like media, or datasets), the file sizes will be so large that it is helpful to symlink to the content rather than copying tehm into the accessioning system (the content does eventually get copied in for preservation and shelving, but symlinks to large files can help in earlier steps of the process).
-		* Most book and image projects will not require this option.
-		* If you have questions about whether it is better to symlink or not for your content, please contact the Accessioning Manager.
+		* Most projects should not use this option.
+		* If you have questions about whether it is better to symlink or not for your content, please contact the Repository Manager.
 	* `Content metadata creation` [required]
 		* `Default` puts each file in a separate resource in the digital object
 		* `Filename` bundles files with the same filename but different extensions into a single resource (for instance foo.tif and foo.jp2), so this is the preferred method for image and book projects
