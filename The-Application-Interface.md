@@ -13,6 +13,7 @@
 * To prepare a job, there are only seven pieces of information needed
 	* `Project name` [required]
 		* This must be unique for a specific user, but does not need to be universally unique. You will get an error if you have already submitted a job with an identical name
+		* Job names cannot include spaces. The allowable characters are: A-Z, a-z, 0-9, hyphen and underscore.
 		* Hint: It's often easiest to use the accessioning ticket number for the Project Name - and makes it easier for the accessioning manager to track your job
 	* `Job type` [required]
 		* You must always start with the `Discovery Report` in order to make sure that your job is valid and able to be accessioned
