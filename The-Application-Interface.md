@@ -30,7 +30,7 @@
 	* `Bundle dir` [required]
 		* The bundle directory is where your content is stored - this will always take the form `/{storageMount}/{projectDirectory}/{contentDirectory}`
 			* Note the preceding slash in the above model
-			* Your {storageMount} value *must* be in the pre-approved list described elsewhere or you will get an almost immediate error
+			* Your {storageMount} value *must* be in the pre-approved list ([see Consul](https://consul.stanford.edu/display/CollAcc/Content+Mount+Paths)) or you will get an almost immediate error
 	* `Staging style symlink` [optional]
 		* Most projects should not use this option.
 		* If you have questions about whether it is better to symlink or not for your content, please contact the Repository Manager.
