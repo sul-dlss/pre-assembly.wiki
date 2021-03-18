@@ -15,7 +15,7 @@ To accession complex content, an additional manifest must be submitted along wit
 - a single "page" resource in a book object may contain: the high-quality archival scan of a page, the web-accessible JP2 version of that scan, the OCR text from that page, and a PDF of a page
 
 
-####The media content type and media manifest
+#### The media content type and media manifest
 
 Currently, the only complex content type that Preassembly fully supports is the media content type, which is designed for audio and video content. Media content files must be grouped in a particular way in order to stream in Stanford's embed player:
 
@@ -47,7 +47,7 @@ The fields are defined as follows
 - **resource_type**: the type that should be given to the resource: all files in the same resource must have the same resource_type
 
 
-**Example**
+#### Example
 
 A real-world example of a media_manifest matching druid https://argo.stanford.edu/view/druid:mp830rp2787 is:
 
@@ -90,10 +90,10 @@ In this example you can see that:
 
 Note that this is only an example to describe how media accessioning works. Many combinations are possible, depending on the nature of your content. The media player requires at least one video or one audio resource but objects can be only video or only audio, and there can be more than one resource for each.
 
-**Accessioning media in batches**
+#### Accessioning media in batches
 
 Media can be accessioned in batches. For a batch of druids, the media_manifest.csv must have a line for each file to be accessioned. This list must correspond to the list of druids in the manifest.csv
 
-**Discovery reports**
+#### Discovery reports
 
 Please run a discovery report before accessioning any media. The discovery report will help identify possible mismatches between the manifest CSVs and the files to be accessioned.
