@@ -67,7 +67,7 @@ In this example you can see that:
 - for the resource labeled "Video file"
   - its resource type is "video"
   - its sequence number is 1
-  - it has two files
+  - it has three files
   - the MOV file is the high-quality archival copy and is stored only in preservation
   - the MP4 file is the streaming copy and is available on the Purl and stored in preservation
   - the JP2 file is the thumbnail that appears over the video player as the default image when the player loads
