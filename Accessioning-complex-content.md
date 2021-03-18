@@ -49,7 +49,7 @@ The fields are defined as follows
 
 #### Example
 
-A real-world example of a media_manifest matching druid https://argo.stanford.edu/view/druid:mp830rp2787 is:
+A real-world example of a media_manifest matching https://purl.stanford.edu/mp830rp2787 is:
 
 ```csv
 source_id,filename,label,sequence,publish,preserve,shelve,resource_type
@@ -81,7 +81,7 @@ In this example you can see that:
   - its resource type is "file"
   - its sequence number is 3
   - it has only one file
-  - this PDF is the release form and is stored only in preservation and not available to the public on the purl
+  - this PDF is the release form and is stored only in preservation and so is not available to the public on the Purl
 - for the resource labeled "Transcript"
   - its resource type is "file"
   - its sequence number is 4
