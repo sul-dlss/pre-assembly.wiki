@@ -38,7 +38,7 @@ Please note that the second line of the CSV above is only providing a descriptio
 The fields are defined as follows
 
 - **source_id**: the source id given at registration (this value is optional)
-- **filename**: the name of the file
+- **filename**: the name of the file. This filename must start with the druid (example: `bb001cc1234_filename.mp4`)
 - **label**: a human-readable label for the resource: All files in the same resource must have the same label
 - **sequence**: a number indicating the sequence in which the resources should be listed on the Purl, starting from 1
 - **publish**: whether the filename should be listed on the Purl (yes/no)
