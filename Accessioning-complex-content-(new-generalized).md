@@ -1,13 +1,17 @@
+## NOTE: THIS WILL REPLACE https://github.com/sul-dlss/pre-assembly/wiki/Accessioning-complex-content when https://github.com/sul-dlss/pre-assembly/pull/768 is merged
+
 ### Accessioning complex content
 
 The default settings for content types such as "book", "image", and "file" are appropriate for a large percentage of the content accessioned into SDR, but some content requires special handling. Complex content refers to any content where you need more granular control over how your files are organized within each object. 
 
-To accession complex content, an additional manifest must be submitted along with the generic preassembly manifest.csv file. This manifest makes it possible to control:
+To accession complex content, an additional manifest must be submitted along with the generic preassembly `manifest.csv` file. This manifest makes it possible to control:
 
 - how files are grouped into resources*
 - whether each file should be accessible from the Purl or only stored in preservation
 - how resources are labeled
 - the order in which resources appear in the viewer
+- the role of a file
+- if an image file is a thumbnail image
 
 \* definition of a resource: a resource is a grouping of files that all fill the same purpose. All files in an object must be part of at least one resource. Examples of resources are: 
 
@@ -15,51 +19,58 @@ To accession complex content, an additional manifest must be submitted along wit
 - a single "page" resource in a book object may contain: the high-quality archival scan of a page, the web-accessible JP2 version of that scan, the OCR text from that page, and a PDF of a page
 
 
-#### The media content type and media manifest
+#### The file manifest
 
-Currently, the only complex content type that Preassembly fully supports is the media content type, which is designed for audio and video content. Media content files must be grouped in a particular way in order to stream in Stanford's embed player:
+An example of complex objects that are accessioned in pre-assembly are multimedia objects, designed for audio and video content. Media content files must be grouped in a particular way in order to stream in Stanford's embed player:
 
 - video files must be grouped into video resources
 - audio files must be grouped into audio resources
 - still image files, if not being used as video or audio thumbnails, must be grouped into image resources
 - additional file types, such as PDFs, must be part of file resources
 
-To accession media files with the appropriate content metadata to enable streaming, you must submit a file called the "media manifest": this file must be called `media_manifest.csv` and it must be located in the same folder as your general "manifest.csv".
+The use of a manifest supports this custom grouping, and also supports other custom objects.
 
-The `media_manifest.csv` must be formatted as follows:
+To use the file manifest, you must (1) select the checkbox that says "I have a file manifest" and (2) submit the file manifest, which must be called `file_manifest.csv` and must be located in the same folder as your general `manifest.csv`.
+
+The `file_manifest.csv` must be formatted as follows and must include the following columns:
+
 
 ```csv
-source_id,filename,label,sequence,publish,preserve,shelve,resource_type
-[optional],filename,human-readable label,number,yes/no,yes/no,yes/no,video/audio/image/file/object
+druid,filename,label,sequence,publish,preserve,shelve,resource_type
+oo000oo0001,filename,human-readable label,number,yes/no,yes/no,yes/no,video/audio/image/file/object/media
 ```
 
-Please note that the second line of the CSV above is only providing a description of what data goes in which field. It should be taken out before submitting the CSV.
+Please note that the second line of the CSV above is only providing an example description of what data goes in which field. It should be taken out before submitting the CSV.
 
-The fields are defined as follows
+The required fields are defined as follows
 
-- **source_id**: the source id given at registration (this value is optional)
-- **filename**: the name of the file. This filename must start with the druid (example: `bb001cc1234_filename.mp4`)
-- **label**: a human-readable label for the resource: All files in the same resource must have the same label
-- **sequence**: a number indicating the sequence in which the resources should be listed on the Purl, starting from 1
-- **publish**: whether the filename should be listed on the Purl (yes/no)
+- **druid**: the druid that identifies the object, the same as in the `manifest.csv` -- note that objects that have multiple files should have this same druid in **all** rows for every file in that object 
+- **filename**: the name of the file found in the `druid` identified in the first column
+- **label**: a human-readable label for the resource (as with the druid, all files in the same resource must have the same label)
+- **sequence**: a number indicating the sequence in which the resources should be listed on the Purl, starting from 1 - starting a new sequence indicates a new resource
+- **publish**: whether the filename should be listed on the PURL (yes/no)
 - **preserve**: whether the file should be stored in preservation (yes/no)
 - **shelve**: whether the file should be stored on the digital Stacks (yes/no)
-- **resource_type**: the type that should be given to the resource: all files in the same resource must have the same resource_type
+- **resource_type**: the type that should be given to the resource (as with the druid and label, all files in the same resource must have the same resource_type)
 
+In addition, there are two optional columns you can add.  They can be left off the `file_manifest.csv` if not needed, but if you do add them, be sure to leave them blank in each row when not needed for that resource/file.
+
+- **thumb**: This column can have a "yes" or "true" for any file in a given resource; if so, that resource will be marked with a "thumb=yes" attribute. It doesn't matter which file in that selected resource gets the value in the thumb column, but you should be sure to set that column blank for any sequences that are not thumbs.
+- **role**: Any file in a resource can have a specified "role", with the allowed values of "transcription", "annotations", "derivative", or "master".  Any other values will be ignored.  This can be useful for OCR or Geo support.
 
 #### Example
 
 A real-world example of a media_manifest matching https://purl.stanford.edu/mp830rp2787 is:
 
 ```csv
-source_id,filename,label,sequence,publish,preserve,shelve,resource_type
-,mp830rp2787_SC1473_s2_Hayman_Warren_Video_pm.mov,"Video file",1,no,yes,no,video
-,mp830rp2787_SC1473_s2_Hayman_Warren_Video_sl.mp4,"Video file",1,yes,yes,yes,video
-,mp830rp2787_SC1473_s2_Hayman_Warren_Video_thumb.jp2,"Video file",1,yes,yes,yes,video
-,mp830rp2787_SC1473_s2_Hayman_Warren_Audio_pm.wav,"Audio file",2,no,yes,no,audio
-,mp830rp2787_SC1473_s2_Hayman_Warren_Audio_sl.m4a,"Audio file",2,yes,yes,yes,audio
-,mp830rp2787_SC1473_s2_Hayman_Warren_Release.pdf,"Release",3,no,yes,no,file
-,mp830rp2787_SC1473_s2_Hayman_Warren_Transcript.pdf,"Transcript",4,yes,yes,yes,file
+druid,filename,label,sequence,publish,preserve,shelve,resource_type
+mp830rp2787,mp830rp2787_SC1473_s2_Hayman_Warren_Video_pm.mov,"Video file",1,no,yes,no,video
+mp830rp2787,mp830rp2787_SC1473_s2_Hayman_Warren_Video_sl.mp4,"Video file",1,yes,yes,yes,video
+mp830rp2787,mp830rp2787_SC1473_s2_Hayman_Warren_Video_thumb.jp2,"Video file",1,yes,yes,yes,video
+mp830rp2787,mp830rp2787_SC1473_s2_Hayman_Warren_Audio_pm.wav,"Audio file",2,no,yes,no,audio
+mp830rp2787,mp830rp2787_SC1473_s2_Hayman_Warren_Audio_sl.m4a,"Audio file",2,yes,yes,yes,audio
+mp830rp2787,mp830rp2787_SC1473_s2_Hayman_Warren_Release.pdf,"Release",3,no,yes,no,file
+mp830rp2787,mp830rp2787_SC1473_s2_Hayman_Warren_Transcript.pdf,"Transcript",4,yes,yes,yes,file
 ```
 
 In this example you can see that:
@@ -90,10 +101,10 @@ In this example you can see that:
 
 Note that this is only an example to describe how media accessioning works. Many combinations are possible, depending on the nature of your content. The media player requires at least one video or one audio resource but objects can be only video or only audio, and there can be more than one resource for each.
 
-#### Accessioning media in batches
+#### Accessioning content in batches
 
-Media can be accessioned in batches. For a batch of druids, the media_manifest.csv must have a line for each file to be accessioned. This list must correspond to the list of druids in the manifest.csv
+Content can be accessioned in batches. For a batch of druids, the `file_manifest.csv` must have a line for each file to be accessioned. This list must correspond to the list of druids in the `manifest.csv`
 
 #### Discovery reports
 
-Please run a discovery report before accessioning any media. The discovery report will help identify possible mismatches between the manifest CSVs and the files to be accessioned.
+Please run a discovery report before accessioning any complex content. The discovery report will help identify possible mismatches between the manifest CSVs and the files to be accessioned.
