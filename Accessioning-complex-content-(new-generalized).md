@@ -60,6 +60,41 @@ In addition, there are two optional columns you can add.  They can be left off t
 - **thumb**: This column can have a "yes" or "true" for any file in a given resource; if so, that resource will be marked with a "thumb=yes" attribute. It doesn't matter which file in that selected resource gets the value in the thumb column, but you should be sure to set that column blank for any sequences that are not thumbs.
 - **role**: Any file in a resource can have a specified "role", with the allowed values of "transcription", "annotations", "derivative", or "master".  Any other values will be ignored.  This can be useful for OCR or Geo support.
 
+#### Checksums
+
+If you have generated checksums for any files in your object, and you place the standard MD5 checksum value in a file that has the exact same filename, but with an `.md5` extension, the checksum for that file will be picked up automatically and added to content metadata.
+
+For example, if you have the following files:
+
+```
+file123.jpg
+file245.jpg
+file245.jpg.md5  <-- a standard md5 text file with "MD5 (file245.jpg) = ee4e90be549c5614ac6282a5b80a506b" in it
+```
+
+with the following `file_manifest.csv`, it will generate the following content metadata:
+
+```
+druid,filename,label,sequence,publish,preserve,shelve,resource_type
+vd000bj0000,file123.jpg,Video File 1,1,yes,yes,yes,video
+vd000bj0000,file245.jpg,Video File 1,1,yes,yes,yes,video
+```
+
+```
+<contentMetadata objectId="vd000bj0000" type="media">
+   <resource sequence="1" id="vd000bj0000_1" type="video">
+      <label>Video file 1</label>
+      <file id="file123.jpg" preserve="yes" publish="yes" shelve="yes"/>
+      <file id="file245.jpg" preserve="yes" publish="yes" shelve="yes">
+           <checksum type="md5">ee4e90be549c5614ac6282a5b80a506b</checksum>
+      </file>
+   </resource>
+<contentMetadata>
+
+Note that the `.md5` file is NOT listed in the `file_manifest.csv` but is found, and the checksum is added to the appropriate file based on the matching filename.
+
+```
+
 #### Caveats
 
 - You must list any and all files in the `file_manifest.csv` that you want to appear in the content metadata.  Files not listed in the manifest will NOT appear in content metadata even if they exist in the object folder and are staged with the object.
