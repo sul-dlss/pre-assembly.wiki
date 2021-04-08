@@ -90,10 +90,10 @@ vd000bj0000,file245.jpg,Video File 1,1,yes,yes,yes,video
       </file>
    </resource>
 <contentMetadata>
+```
 
 Note that the `.md5` file is NOT listed in the `file_manifest.csv` but is found, and the checksum is added to the appropriate file based on the matching filename.
 
-```
 
 #### Caveats
 
