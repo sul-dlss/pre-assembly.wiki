@@ -30,10 +30,12 @@ An example of complex objects that are accessioned in pre-assembly are multimedi
 
 The use of a manifest supports this custom grouping, and also supports other custom objects.
 
-To use the file manifest, you must (1) select the checkbox that says "I have a file manifest" and (2) submit the file manifest, which must be called `file_manifest.csv` and must be located in the same folder as your general `manifest.csv`.
+To use the file manifest, you must
 
-The `file_manifest.csv` must be formatted as follows and must include the following columns:
+1. select the checkbox that says "I have a file manifest" and 
+2. place the file manifest, which must be called `file_manifest.csv`, in the same folder as your general `manifest.csv`.
 
+The `file_manifest.csv` must be formatted as follows:
 
 ```csv
 druid,filename,label,sequence,publish,preserve,shelve,resource_type
@@ -42,18 +44,18 @@ oo000oo0001,filename,human-readable label,number,yes/no,yes/no,yes/no,video/audi
 
 Please note that the second line of the CSV above is only providing an example description of what data goes in which field. It should be taken out before submitting the CSV.
 
-The required fields are defined as follows
+The required columns must be labeled exactly as below and are defined as follows:
 
-- **druid**: the druid that identifies the object, the same as in the `manifest.csv` -- note that objects that have multiple files should have this same druid in **all** rows for every file in that object 
+- **druid**: the druid that identifies the object, the same as in the `manifest.csv` (all files in the same object should have the same druid listed in **all** rows for every file in that object) 
 - **filename**: the name of the file found in the `druid` identified in the first column
-- **label**: a human-readable label for the resource (as with the druid, all files in the same resource must have the same label)
-- **sequence**: a number indicating the sequence in which the resources should be listed on the Purl, starting from 1 - starting a new sequence indicates a new resource
-- **publish**: whether the filename should be listed on the PURL (yes/no)
+- **label**: a human-readable label for the resource (note: all files in the same resource must have the same label)
+- **sequence**: a number indicating the sequence in which the resources should be listed on the PURL, starting from 1.  This column is also used to define when a new resource begins, which is when you have the next sequence listed (e.g. 2) - incrementing the sequence indicates a new resource
+- **publish**: whether the file should be listed on the PURL (yes/no)
 - **preserve**: whether the file should be stored in preservation (yes/no)
 - **shelve**: whether the file should be stored on the digital Stacks (yes/no)
-- **resource_type**: the type that should be given to the resource (as with the druid and label, all files in the same resource must have the same resource_type)
+- **resource_type**: the type that should be given to the resource (note: as with the label, all files in the same resource should have the same resource_type)
 
-In addition, there are two optional columns you can add.  They can be left off the `file_manifest.csv` if not needed, but if you do add them, be sure to leave them blank in each row when not needed for that resource/file.
+In addition, there are two optional columns you can add.  They can be left off the `file_manifest.csv` if not needed, but if you do add these to the header of the csv, be sure to leave the values blank in each row when not needed for that resource/file.
 
 - **thumb**: This column can have a "yes" or "true" for any file in a given resource; if so, that resource will be marked with a "thumb=yes" attribute. It doesn't matter which file in that selected resource gets the value in the thumb column, but you should be sure to set that column blank for any sequences that are not thumbs.
 - **role**: Any file in a resource can have a specified "role", with the allowed values of "transcription", "annotations", "derivative", or "master".  Any other values will be ignored.  This can be useful for OCR or Geo support.
