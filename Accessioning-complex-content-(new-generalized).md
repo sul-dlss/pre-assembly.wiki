@@ -48,8 +48,8 @@ The required columns must be labeled exactly as below and are defined as follows
 
 - **druid**: the druid that identifies the object, the same as in the `manifest.csv` (all files in the same object should have the same druid listed in **all** rows for every file in that object) 
 - **filename**: the name of the file found in the `druid` identified in the first column
-- **label**: a human-readable label for the resource (note: all files in the same resource must have the same label)
-- **sequence**: a number indicating the sequence in which the resources should be listed on the PURL, starting from 1.  This column is also used to define when a new resource begins, which is when you have the next sequence listed (e.g. 2) - incrementing the sequence indicates a new resource
+- **label**: a human-readable label for the resource (note: all files in the same resource should have the same label)
+- **sequence**: a number indicating the sequence in which the resources should be listed on the PURL, starting from 1.  This column is also used to define when a new resource begins, which is when you have the next sequence listed (e.g. 2) - incrementing the sequence indicates a new resource.  You should make the sequences sequential (e.g. 1,2,3,...) 
 - **publish**: whether the file should be listed on the PURL (yes/no)
 - **preserve**: whether the file should be stored in preservation (yes/no)
 - **shelve**: whether the file should be stored on the digital Stacks (yes/no)
@@ -59,6 +59,13 @@ In addition, there are two optional columns you can add.  They can be left off t
 
 - **thumb**: This column can have a "yes" or "true" for any file in a given resource; if so, that resource will be marked with a "thumb=yes" attribute. It doesn't matter which file in that selected resource gets the value in the thumb column, but you should be sure to set that column blank for any sequences that are not thumbs.
 - **role**: Any file in a resource can have a specified "role", with the allowed values of "transcription", "annotations", "derivative", or "master".  Any other values will be ignored.  This can be useful for OCR or Geo support.
+
+#### Caveats
+
+- You must list any and all files in the `file_manifest.csv` that you want to appear in the content metadata.  Files not listed in the manifest will NOT appear in content metadata even if they exist in the object folder and are staged with the object.
+- Conversely, if you list files in the manifest and they do NOT exist in the object (even if you have a typo in the filename), they will STILL be listed.  The content metadata is built from the manifest and NOT from scanning the object folder, which is different than what happens you do not provide a `file_manifest.csv`
+- If you do not have a sequence of "1" in the first row after the header, content metadata will NOT be generated correctly, so put the files in sequentially when adding to the manifest.
+- Although you do not need to repeat the label and sequence value for each file in the same resource, it is recommended that you do to avoid any unexpected problems.  If you leave repeated `label` and `sequence` values blank in following rows, the value in the `label` column on the line starting the new resource will be used, and the value of the sequence will be assumed to be the same until is incremented.
 
 #### Example
 
