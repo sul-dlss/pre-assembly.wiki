@@ -20,11 +20,11 @@ To accession complex content, an additional manifest must be submitted along wit
 
 #### Accessioning with a file manifest
 
-To use a file manifest to accession complex content, selecting the following options when creating your pre-assembly job:
+To use a file manifest to accession complex content when starting a new job, configuration everything as normal, selecting the options below:
 
-* "Content structure" drop-down menu == Choose the type of content you are accessioning, as with other pre-assembly jobs, all objects in the batch must be the same type
 * "Content metadata creation" drop-down menu == "Default"
 * "I have a file manifest" checkbox == checked
+* "Preserve, Shelve, Publish Settings" radio button == "Default"
 
 Create a manifest called "file_manifest.csv" with all of the files and place in the same location as the "manifest.csv" file with your content.  The structure of this file is described below.
 
