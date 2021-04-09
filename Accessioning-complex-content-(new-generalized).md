@@ -18,12 +18,15 @@ To accession complex content, an additional manifest must be submitted along wit
 - a single "video" resource in a media object may contain: the high-quality archival copy of a video plus the web-accessible streaming copy of the same video
 - a single "page" resource in a book object may contain: the high-quality archival scan of a page, the web-accessible JP2 version of that scan, the OCR text from that page, and a PDF of a page
 
-#### Using a file manifest
+#### Accessioning with a file manifest
 
 To use a file manifest to accession complex content, selecting the following options when creating your pre-assembly job:
 
+* "Content structure" drop-down menu == Choose the type of content you are accessioning, as with other pre-assembly jobs, all objects in the batch must be the same type
 * "Content metadata creation" drop-down menu == "Default"
 * "I have a file manifest" checkbox == checked
+
+Create a manifest called "file_manifest.csv" with all of the files and place in the same location as the "manifest.csv" file with your content.  The structure of this file is described below.
 
 #### The file manifest
 
