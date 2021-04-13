@@ -2,9 +2,14 @@
 
 ### Accessioning complex content
 
-The default settings for content types such as "book", "image", and "file" are appropriate for a large percentage of the content accessioned into SDR, but some content requires special handling. Complex content refers to any content where you need more granular control over how your files are organized within each object. 
+The default settings for content types such as "book", "image", and "file" are appropriate for a large percentage of the content accessioned into SDR, but some content requires special handling. Complex content refers to any content where you need more granular control over how your files are organized within each object. An example of complex objects that are accessioned in pre-assembly are multimedia objects, designed for audio and video content. Media content files must be grouped in a particular way in order to stream in Stanford's embed player:
 
-To accession complex content, an additional manifest must be submitted along with the generic preassembly `manifest.csv` file. This manifest makes it possible to control:
+- video files must be grouped into video resources
+- audio files must be grouped into audio resources
+- still image files, if not being used as video or audio thumbnails, must be grouped into image resources
+- additional file types, such as PDFs, must be part of file resources
+
+The use of a manifest supports this custom grouping, and also supports other custom objects.  In order to accession complex content, an additional manifest must be submitted along with the generic preassembly `manifest.csv` file. This manifest makes it possible to control:
 
 - how files are grouped into resources*
 - whether each file should be accessible from the Purl or only stored in preservation
@@ -27,23 +32,9 @@ To use a file manifest to accession complex content when starting a new job, con
 * "I have a file manifest" checkbox == checked
 * "Preserve, Shelve, Publish Settings" radio button == "Default"
 
-Create a manifest called "file_manifest.csv" with all of the files and place in the same location as the "manifest.csv" file with your content.  The structure of this file is described below.
+Then you must create a manifest called "file_manifest.csv" listing all of the files in all of your objects, and place this manifest file in the same location as the "manifest.csv" file with your content.  The structure of this manifest file is described below.
 
 #### The file manifest
-
-An example of complex objects that are accessioned in pre-assembly are multimedia objects, designed for audio and video content. Media content files must be grouped in a particular way in order to stream in Stanford's embed player:
-
-- video files must be grouped into video resources
-- audio files must be grouped into audio resources
-- still image files, if not being used as video or audio thumbnails, must be grouped into image resources
-- additional file types, such as PDFs, must be part of file resources
-
-The use of a manifest supports this custom grouping, and also supports other custom objects.
-
-To use the file manifest, you must
-
-1. select the checkbox that says "I have a file manifest" and 
-2. place the file manifest, which must be called `file_manifest.csv`, in the same folder as your general `manifest.csv`.
 
 The `file_manifest.csv` must be formatted as follows:
 
