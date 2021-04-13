@@ -22,6 +22,7 @@ To accession complex content, an additional manifest must be submitted along wit
 
 To use a file manifest to accession complex content when starting a new job, configuration everything as normal, selecting the options below:
 
+* "Content structure" drop-down menu == Choose the content type, be sure to select "Media" for media objects.
 * "Content metadata creation" drop-down menu == "Default"
 * "I have a file manifest" checkbox == checked
 * "Preserve, Shelve, Publish Settings" radio button == "Default"
