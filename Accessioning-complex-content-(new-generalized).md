@@ -39,7 +39,7 @@ Then you must create a manifest called "file_manifest.csv" listing all of the fi
 The `file_manifest.csv` must be formatted as follows:
 
 ```csv
-druid,filename,label,sequence,publish,preserve,shelve,resource_type
+object,filename,label,sequence,publish,preserve,shelve,resource_type
 oo000oo0001,filename,human-readable label,number,yes/no,yes/no,yes/no,video/audio/image/file/object/media
 ```
 
@@ -47,8 +47,8 @@ Please note that the second line of the CSV above is only providing an example d
 
 The required columns must be labeled exactly as below and are defined as follows:
 
-- **druid**: the druid that identifies the object, the same as in the `manifest.csv` (all files in the same object should have the same druid listed in **all** rows for every file in that object) 
-- **filename**: the name of the file found in the `druid` identified in the first column
+- **object**: the object folder that contains the files for the given object, must be the same as in the `manifest.csv` (note: all files in the same object should have the same object folder listed in **all** rows for every file in that object) 
+- **filename**: the name of the file found in the `object` identified in the first column; can be multiple rows per object
 - **label**: a human-readable label for the resource (note: all files in the same resource should have the same label)
 - **sequence**: a number indicating the sequence in which the resources should be listed on the PURL, starting from 1.  This column is also used to define when a new resource begins, which is when you have the next sequence listed (e.g. 2) - incrementing the sequence indicates a new resource.  You should make the sequences sequential (e.g. 1,2,3,...) 
 - **publish**: whether the file should be listed on the PURL (yes/no)
@@ -76,7 +76,7 @@ file245.jpg.md5  <-- a standard md5 text file with "MD5 (file245.jpg) = ee4e90be
 with the following `file_manifest.csv`, it will generate the following content metadata:
 
 ```
-druid,filename,label,sequence,publish,preserve,shelve,resource_type
+object,filename,label,sequence,publish,preserve,shelve,resource_type
 vd000bj0000,file123.jpg,Video File 1,1,yes,yes,yes,video
 vd000bj0000,file245.jpg,Video File 1,1,yes,yes,yes,video
 ```
@@ -108,7 +108,7 @@ Note that the `.md5` file is NOT listed in the `file_manifest.csv` but is found,
 A real-world example of a media_manifest matching https://purl.stanford.edu/mp830rp2787 is:
 
 ```csv
-druid,filename,label,sequence,publish,preserve,shelve,resource_type
+object,filename,label,sequence,publish,preserve,shelve,resource_type
 mp830rp2787,mp830rp2787_SC1473_s2_Hayman_Warren_Video_pm.mov,"Video file",1,no,yes,no,video
 mp830rp2787,mp830rp2787_SC1473_s2_Hayman_Warren_Video_sl.mp4,"Video file",1,yes,yes,yes,video
 mp830rp2787,mp830rp2787_SC1473_s2_Hayman_Warren_Video_thumb.jp2,"Video file",1,yes,yes,yes,video
@@ -148,7 +148,7 @@ Note that this is only an example to describe how media accessioning works. Many
 
 #### Accessioning content in batches
 
-Content can be accessioned in batches. For a batch of druids, the `file_manifest.csv` must have a line for each file to be accessioned. This list must correspond to the list of druids in the `manifest.csv`
+Content can be accessioned in batches. For a batch of druids, the `file_manifest.csv` must have a line for each file to be accessioned. This list must correspond to the list of objects in the `manifest.csv`.  The object folders do not necessary need to be the same name as druid, but they can be.  The `manifest.csv` includes both the druid (identifer) and the object folder (the folder on disk with the files).  The `file_manifest.csv` only references the object folder -- the druid identifier comes from the `manifest.csv`.
 
 #### Discovery reports
 
