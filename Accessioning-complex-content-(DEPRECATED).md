@@ -1,3 +1,5 @@
+# THIS IS DEPRECATED.  SEE https://github.com/sul-dlss/pre-assembly/wiki/Accessioning-complex-content
+
 ### Accessioning complex content
 
 The default settings for content types such as "book", "image", and "file" are appropriate for a large percentage of the content accessioned into SDR, but some content requires special handling. Complex content refers to any content where you need more granular control over how your files are organized within each object. 
