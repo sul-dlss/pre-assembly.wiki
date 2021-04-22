@@ -1,6 +1,6 @@
-## NOTE: THIS WILL REPLACE https://github.com/sul-dlss/pre-assembly/wiki/Accessioning-complex-content when https://github.com/sul-dlss/pre-assembly/pull/768 is merged
-
 ### Accessioning complex content
+
+**Note**: this type of accessioning used to be specific to media but is now generalized with a few changes.
 
 The default settings for content types such as "book", "image", and "file" are appropriate for a large percentage of the content accessioned into SDR, but some content requires special handling. Complex content refers to any content where you need more granular control over how your files are organized within each object. An example of complex objects that are accessioned in pre-assembly are multimedia objects, designed for audio and video content. Media content files must be grouped in a particular way in order to stream in Stanford's embed player:
 
