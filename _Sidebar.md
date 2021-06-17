@@ -4,6 +4,7 @@
   * [Content Staging](https://github.com/sul-dlss/pre-assembly/wiki/Content-Staging)
   * [Creating A Manifest](https://github.com/sul-dlss/pre-assembly/wiki/Creating-A-Manifest)
   * [Accessioning complex content](https://github.com/sul-dlss/pre-assembly/wiki/Accessioning-complex-content)
+  * [Accessioning images with captions](https://github.com/sul-dlss/pre-assembly/wiki/Accessioning-images-with-captions-(labels))
   * [The Application Interface](https://github.com/sul-dlss/pre-assembly/wiki/The-Application-Interface)
   * [Running the Discovery Report and Preassembly Jobs](https://github.com/sul-dlss/pre-assembly/wiki/Discovery-Report-and-Accessioning)
   * [What Happens After My Job Completes?](https://github.com/sul-dlss/pre-assembly/wiki/After-Accessioning)
