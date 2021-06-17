@@ -8,7 +8,9 @@ The file_manifest.csv should include the following headers.
 ```
 object,filename,label,sequence,publish,preserve,shelve,resource_type
 ```
-Each file_manifest.csv row should contain data for each file in your batch. The data should consist of the following:
+The file_manifest.csv is where you will supply the captions for your images, under the column labeled "label". Each file in your accessioning batch should be listed in the file_manifest.csv 
+
+The data for each column should consist of the following:
 
 - object: the folder where the file is stored. This corresponds to the "object" column in the manifest.csv
 - filename: the name of the file
@@ -17,22 +19,24 @@ Each file_manifest.csv row should contain data for each file in your batch. The 
 - publish: ("yes"/"no") whether the file should be listed on the Purl
 - preserve: ("yes"/"no") whether the file should be sent to preservation
 - shelve: ("yes"/"no") whether the file should be stored on Stacks (the server that makes files available to the public)
-- resource_type: the type of resource. For images, it should be "image".
+- resource_type: the type of resource. For images, it should be "image". If you are combining image files with other file types in the same druid, such as PDFs or text files, choose "file".
 
 **Special note on choosing the publish/shelve/preserve settings**
 
-The Stanford image viewer uses a format called JPEG2000 ("JP2" for short) to present images in high resolutions with dynamic zoom options. Most images accessioned into SDR do not use JP2 as a preservation format, instead using more common formats such as TIFF, JPG, or PNG. When images are accessioned in these formats, a copy is made in JP2 format during accessioning specifically for use with the viewer. This automatically-generated copy is generally not sent to the preservation system as it can be re-generated from the preservation copy.
+The Stanford image viewer uses a format called JPEG2000 ("JP2" for short) to present images in high resolution with dynamic zoom options. Most images accessioned into SDR do not use JP2 as a preservation format, instead using more common formats such as TIFF, JPG, or PNG. When images are accessioned in these formats, a copy is made in JP2 format during accessioning specifically for use with the viewer. This automatically-generated copy is generally not sent to the preservation system as it can be re-generated from the preservation copy. 
 
-What this means for accessioning images using a file_manifest.
+Images accessioned as JP2 files are retained as JP2 files and do not trigger the automatic image generation process.
+
+What this means for the publish, shelve, and preserve settings:
 
 If your file is not a JP2 image:
 
-- the preserve setting
- - always choose "yes" (on rare occasions you may not want a file to be preserved, but this would be very unusual)
-- the shelve setting
- - select "no" if you only want the auto-generated JP2 file in the image viewer to be downloadable (this is the default for most image formats)
+- preserve
+ - always choose "yes" (on rare occasions you may not want a file to be preserved, but this would be unusual)
+- shelve
+ - select "no" if you only want the auto-generated JP2 file to be downloadable (this is the default for simple image accessioning)
  - select "yes" if you would like someone to be able to download the original file (this would allow downloading the TIFF itself, for example)
-- the publish setting
+- publish
  - choose the same setting you chose for "shelve": this setting determines if the file is listed in the viewer; "shelve" determines where the file is stored
 
 Behind the scenes, the automatically-generated JP2 images will be given the proper settings to display in the viewer.
@@ -89,4 +93,4 @@ Type: image
         File: birds-eye.jpg (image/jpeg, 3.98 MB, preserve)
         File: birds-eye.jp2 (image/jp2, 2.07 MB, publish/shelve)
 ```
-In the image viewer, the label shows as the image caption and the JP2 copy of the image is available to the public. The original file is preserved in SDR.
+In the image viewer, the label shows as the image caption and the JP2 copy of the image is available to the public. The original JPG file is preserved in SDR.
