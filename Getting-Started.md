@@ -1,8 +1,8 @@
 ### Preamble
 * In order to have access to the [Preassembly Application](https://sul-preassembly-prod.stanford.edu), you'll need to be a member of the appropriate Stanford workgroup. 
 
-	* Note: you will need to be on the Stanford Network (or VPN) to work with the application.
-        * Detailed instructions on how to access Preassembly are available on [Consul](https://consul.stanford.edu/pages/viewpage.action?pageId=162890764)
+  * Note: you will need to be on the Stanford Network (or VPN) to work with the application.
+  * Detailed instructions on how to access Preassembly are available on [Consul](https://consul.stanford.edu/pages/viewpage.action?pageId=162890764)
 
 * To become a member of the accessioning workgroup, please contact the Repository Manager, Andrew Berger, with your name and SUNet ID, department within the library, and reason for needing access to the application.
 
