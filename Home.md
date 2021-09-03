@@ -12,7 +12,7 @@ The application allows users to enqueue two related but distinct pieces of funct
 - Discovery Report Job 
   - Discovery reports analyze the batch to be accessioned and check for possible errors
 - Run Preassembly Job
-  - Preassembly jobs run the actual Preassembly process. Generally, a Preassembly job should only be run following a successful discovery report for that same job.
+  - Preassembly jobs run the actual Preassembly process. Generally, a Preassembly job should only be run following a successful discovery report for that same batch.
 
 Once submitted from the web, both types of job run in the background to allow long-running and parallel jobs. You can submit a job and leave it running and the system will send you an email when the job is complete.  
 
