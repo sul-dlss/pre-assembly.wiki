@@ -24,7 +24,7 @@
 			* `Simple Book` covers book-like materials
 			* `Book as Image` is for book-like materials that should not be paginated
 			* `File` is for objects that should be file-download only
-			* `Media` is for material that should be presented in the embedded streaming viewer (audio or visual)
+			* `Media` is for material that should be presented in the embedded streaming viewer (audio or visual). Note that if you use the media content type, you must supply a file manifest. ([See instructions](https://github.com/sul-dlss/pre-assembly/wiki/Accessioning-complex-content))
             * `3d` is for 3d objects
 		* If your content doesn't easily fit into one of these categories, please consult with the Accessioning Manager before accessioning the content.
 	* `Bundle dir` [required]
