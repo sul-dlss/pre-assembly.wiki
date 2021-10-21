@@ -7,6 +7,7 @@
   * [Accessioning images with captions](https://github.com/sul-dlss/pre-assembly/wiki/Accessioning-images-with-captions-(labels))
   * [The Application Interface](https://github.com/sul-dlss/pre-assembly/wiki/The-Application-Interface)
   * [Running the Discovery Report and Preassembly Jobs](https://github.com/sul-dlss/pre-assembly/wiki/Discovery-Report-and-Accessioning)
+  * [Explanation of possible errors found by a discovery report](https://github.com/sul-dlss/pre-assembly/wiki/Explanation-of-possible-errors-in-a-discovery-report)
   * [What Happens After My Job Completes?](https://github.com/sul-dlss/pre-assembly/wiki/After-Accessioning)
   * [My Job Seems to Be Taking A Really Long Time (like... days!)](https://github.com/sul-dlss/pre-assembly/wiki/My-Job-Seems-to-Be-Taking-A-Really-Long-Time)
   * [My files did not show up on the PURL as expected](https://github.com/sul-dlss/pre-assembly/wiki/My-files-did-not-show-up-on-the-PURL-as-expected)
