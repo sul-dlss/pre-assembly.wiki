@@ -1,4 +1,4 @@
-The following list includes all possible errors that could be found in a discovery report, along with suggestions of what steps to take upon seeing the error.
+The following list includes all possible errors that could be found in a discovery report, along with suggestions of what steps to take upon seeing the error. Having trouble finding the errors in your report? Try out Namoi Dushay's [Jupyter Notebook](https://colab.research.google.com/drive/19YzQx3vFqXoc2jawNl23YGTrLIWDRE5u?authuser=1#scrollTo=872d4c95-2267-4800-817d-1eca166a863d).
 
 ### dor_connection_error
 There is a problem connecting to the Digital Object Repository. Try running your discovery report a second time. If you are still getting this error, contact the repository manager. It could be a sign that there is a problem with the network.
