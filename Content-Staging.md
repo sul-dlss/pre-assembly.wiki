@@ -28,6 +28,8 @@
 
 * To prepare content from the command line on the mounted drive, create two files in the folder that contains the content folder, either by uploading them or by using a command-line text editor such as `nano`. The first file should be called `druids.txt` and contain a list of the druids being prepared, one per line. The second should be called `filenames.txt` and contain one druid-filename pair per line, separated by a tab.
 
+    - Both `druids.txt` and `filenames.txt` should have Unix (`\n`) style line endings. If the file was created in a Windows program that uses `\r\n` or a Mac program that uses `\r`, use the `dos2unix` command to convert the line endings to `\n`: `dos2unix /path/to/file.txt`
+
     - To create the sub-folders:
 `while read druid; do mkdir content/"$druid"; done <druids.txt`
 
