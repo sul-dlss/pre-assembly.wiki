@@ -16,7 +16,6 @@ The use of a manifest supports this custom grouping, and also supports other cus
 - how resources are labeled
 - the order in which resources appear in the viewer
 - the role of a file
-- if an image file is a thumbnail image
 
 \* definition of a resource: a resource is a grouping of files that all fill the same purpose. All files in an object must be part of at least one resource. Examples of resources are: 
 
@@ -58,7 +57,6 @@ The required columns must be labeled exactly as below and are defined as follows
 
 In addition, there are two optional columns you can add.  They can be left off the `file_manifest.csv` if not needed, but if you do add these to the header of the csv, be sure to leave the values blank in each row when not needed for that resource/file.
 
-- **thumb**: This column can have a "yes" or "true" for any file in a given resource; if so, that resource will be marked with a "thumb=yes" attribute. It doesn't matter which file in that selected resource gets the value in the thumb column, but you should be sure to set that column blank for any sequences that are not thumbs.
 - **role**: Any file in a resource can have a specified "role", with the allowed values of "transcription", "annotations", "derivative", or "master".  Any other values will be ignored.  This can be useful for OCR or Geo support.
 
 #### Checksums
