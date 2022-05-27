@@ -73,7 +73,7 @@ file245.jpg.md5  <-- a standard md5 text file with "MD5 (file245.jpg) = ee4e90be
 
 with the following `file_manifest.csv`, 
 
-```
+```csv
 object,filename,label,sequence,publish,preserve,shelve,resource_type
 vd000bj0000,file123.jpg,Video File 1,1,yes,yes,yes,video
 vd000bj0000,file245.jpg,Video File 1,1,yes,yes,yes,video
@@ -81,7 +81,7 @@ vd000bj0000,file245.jpg,Video File 1,1,yes,yes,yes,video
 
 it will generate the following content metadata:
 
-```
+```xml
 <contentMetadata objectId="vd000bj0000" type="media">
    <resource sequence="1" id="vd000bj0000_1" type="video">
       <label>Video file 1</label>
