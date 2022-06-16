@@ -13,4 +13,4 @@
   * [My files did not show up on the PURL as expected](https://github.com/sul-dlss/pre-assembly/wiki/My-files-did-not-show-up-on-the-PURL-as-expected)
   * [Advanced Use](https://github.com/sul-dlss/pre-assembly/wiki/Advanced-Use)
   * [Using preassembly for self-deposited content](https://github.com/sul-dlss/pre-assembly/wiki/Using-preassembly-for-%22self-deposit%22-content-(originating-from-Hydrus-or-H2))
-  * Getting statistics on Usage(https://github.com/sul-dlss/pre-assembly/wiki/Getting-statistics-on-Usage)
+  * [Getting statistics on Usage](https://github.com/sul-dlss/pre-assembly/wiki/Getting-statistics-on-Usage)
