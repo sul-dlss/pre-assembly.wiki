@@ -37,4 +37,5 @@
 * However, the easiest way to track the progress of your content at this point is in [Argo](https://argo.stanford.edu)
 
 ### More advanced monitoring
-The system has background workers that are doing the jobs of discovery and pre-assembly for you. If you ever wonder why a job is taking a particularly long time, or if it has failed entirely, you can visit: [https://sul-preassembly-prod.stanford.edu/resque/overview](https://sul-preassembly-prod.stanford.edu/resque/overview) . This page will show you how many workers are working, which jobs are in queue, and a long list of failed jobs as well.
+
+The system has background workers that are doing the jobs of discovery and pre-assembly for you. If you ever wonder why a job is taking a particularly long time you can visit: [https://sul-preassembly-prod.stanford.edu/resque/overview](https://sul-preassembly-prod.stanford.edu/resque/overview) . This page will show you how many workers are working, which jobs are in queue, and a long list of failed jobs as well.  The pre-assembly user interface will show the result of each job run, including if it has failed for some reason, so typically you will not have any need for this advanced monitoring. 
