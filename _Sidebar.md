@@ -14,3 +14,4 @@
   * [Advanced Use](https://github.com/sul-dlss/pre-assembly/wiki/Advanced-Use)
   * [Using preassembly for self-deposited content](https://github.com/sul-dlss/pre-assembly/wiki/Using-preassembly-for-%22self-deposit%22-content-(originating-from-Hydrus-or-H2))
   * [Getting statistics on Usage](https://github.com/sul-dlss/pre-assembly/wiki/Getting-statistics-on-Usage)
+  * [Usage Statistics](https://github.com/sul-dlss/pre-assembly/wiki/Getting-statistics-on-Usage)
