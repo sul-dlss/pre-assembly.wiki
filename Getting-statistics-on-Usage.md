@@ -2,7 +2,7 @@ By running some commands on the Rails console or Rake tasks on the server, you c
 
 ### Rails Console Commands
 
-The following need to be run on the server on the Rails console, so after SSHing into the server, start the console:
+The following need to be run on the server on the Rails console, so SSHing into the server and start the console:
 
 ```
 cap prod ssh
