@@ -69,4 +69,5 @@ It iterates over all discovery report jobs in the database, and then outputs sta
 ```
 cap prod ssh
 RAILS_ENV=production bundle exec rake reports:discovery
+less tmp/discovery_report_stats.csv
 ```
