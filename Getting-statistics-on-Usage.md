@@ -5,7 +5,8 @@ By running some commands on the Rails console or Rake tasks on the server, you c
 The following need to be run on the server on the Rails console, so SSHing into the server and start the console:
 
 ```
-cap prod ssh
+ssh preassembly@sul-preassembly-prod.stanford.edu
+cd pre-assembly/current
 bundle exec rails c -e production
 ```
 
@@ -67,7 +68,8 @@ The following are run as a rake task, so NOT on the Rails console, but on the se
 It iterates over all discovery report jobs in the database, and then outputs statistics on all jobs which have JSON reports still available on disk.  The output is a CSV file with the following headers: `num_objects, num_files, num_errors, runtime_minutes, user, report_date`
 
 ```
-cap prod ssh
+ssh preassembly@sul-preassembly-prod.stanford.edu
+cd pre-assembly/current
 RAILS_ENV=production bundle exec rake reports:discovery
 less tmp/discovery_report_stats.csv
 ```
