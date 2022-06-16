@@ -2,7 +2,8 @@
 
 * Now that all of your content is registered and staged, it's time to go to [the application](https://sul-preassembly-prod.stanford.edu).
 
-[[https://raw.githubusercontent.com/wiki/sul-dlss/pre-assembly/images/Screenshot%202018-10-16%2013.53.10.png]]
+![Screen Shot 2022-06-16 at 11 10 48 AM](https://user-images.githubusercontent.com/47137/174137725-b3ef4e51-7c1e-426d-bca5-6ba6957a2abc.png)
+
 
 * When you first arrive on the main page of the application, you are presented with a form on the left-hand side of the screen and a job history on the right-hand side of the screen.
 
