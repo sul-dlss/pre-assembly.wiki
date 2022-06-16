@@ -21,7 +21,8 @@
 
 * In the example above, there are no errors, and we see how many and what type of files are being included in the run. We also get a sense of overall preservation storage size.
 
-* If there ARE errors, please correct those and re-run the Discovery Report (choose the `New Discovery Report` option to re-run the report on the same project): [[https://raw.githubusercontent.com/wiki/sul-dlss/pre-assembly/images/Screenshot%202018-10-16%2015.48.21.png]]
+* If there ARE errors, please correct those and re-run the Discovery Report (choose the `New Discovery Report` option to re-run the report on the same project): 
+![Screen Shot 2022-06-16 at 11 14 55 AM](https://user-images.githubusercontent.com/47137/174138608-ffb8febe-9507-4184-9646-03776719537a.png)
 
 #### Starting Accessioning
 
