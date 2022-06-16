@@ -44,4 +44,4 @@
 		* `Preserve=Yes, Shelve=Yes, Publish=Yes` will make all files in your pre-assembly job available from the Purl as well as send them to preservation storage. Only use this setting if you know that the default settings will not be appropriate for your pre-assembly job, and that all files in the job should be made available online. If in doubt about whether to use this setting, please contact the Repository Manager.
 		
 * Once you have filled out the form correctly and clicked the `Submit` button, a job will be created and will appear in the right-hand `Recent jobs` column.
-* You can refresh the page, impatiently, to see if your job status changes from `not done` to `done` OR you can just walk away... the system will email you when your report (or preassembly run) is complete.
+* You can refresh the page, impatiently, to watch your job status changes from `Waiting` to `Running` to `Completed`.  OR you can just walk away... the system will email you when your report (or preassembly run) is complete.  Note that the page does not auto-refresh when a job status changes, you need to refresh the webpage yourself.
