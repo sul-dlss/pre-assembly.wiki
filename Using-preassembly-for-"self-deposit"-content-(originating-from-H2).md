@@ -30,6 +30,7 @@ These instructions do not assume:
 
 - **For the large-file deposit workflow**: get the despositor's files from the Globus server
   - Using rsync or scp, copy the files from their Globus folder location to the druid folder
+    - On the Globus server, using the command line, the files will be found under the `/tank/globus/restricted/sdr_ingest/` directory hierarchy (rather than through the Globus browser URLs)
   - This requires access to the Globus server (`sul-globus-prod`) so that the files can be copied directly from server to server
 
 - **For non-Globus submissions**: get the depositor's files from the location provided
