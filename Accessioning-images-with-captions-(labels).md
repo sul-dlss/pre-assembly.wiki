@@ -32,12 +32,12 @@ What this means for the publish, shelve, and preserve settings:
 If your file is not a JP2 image:
 
 - preserve
- - always choose "yes" (on rare occasions you may not want a file to be preserved, but this would be unusual)
+  - always choose "yes" (on rare occasions you may not want a file to be preserved, but this would be unusual)
 - shelve
- - select "no" if you only want the auto-generated JP2 file to be downloadable (this is the default for simple image accessioning)
- - select "yes" if you would like someone to be able to download the original file (this would allow downloading the TIFF itself, for example)
+  - select "no" if you only want the auto-generated JP2 file to be downloadable (this is the default for simple image accessioning)
+  - select "yes" if you would like someone to be able to download the original file (this would allow downloading the TIFF itself, for example)
 - publish
- - choose the same setting you chose for "shelve": this setting determines if the file is listed in the viewer; "shelve" determines where the file is stored
+  - choose the same setting you chose for "shelve": this setting determines if the file is listed in the viewer; "shelve" determines where the file is stored
 
 Behind the scenes, the automatically-generated JP2 images will be given the proper settings to display in the viewer.
 
