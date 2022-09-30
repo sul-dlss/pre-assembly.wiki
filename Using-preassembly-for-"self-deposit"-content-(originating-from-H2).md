@@ -2,20 +2,20 @@
 
 In the vast majority of cases, content deposited into the SDR via the self-deposit application at [sdr.stanford.edu](https://sdr.stanford.edu) should be managed through the self-deposit application. When possible, any updates to self-deposited items (including metadata updates), should be made through that application. 
 
-Nevertheless, there are a small number of situations where items originally submitted via self-deposit must be updated in Preassembly. In these situations, the items should not be updated in the self-deposit application again, if that can be avoided. Updating these items from the self-deposit application will overwrite the changes previously made in Argo or Preassembly, as the self-deposit application does not preserve changes made using other SDR applications.
+Nevertheless, there are a small number of situations where items originally submitted via self-deposit must be updated in Preassembly. In these situations, the items should not be updated in the self-deposit application again.
 
 The two primary situations where it's necessary to use Preassembly for self-deposited items are:
 
 1. Large file deposits (i.e. where the volume of data is too large for the self-deposit application to handle)
-2. Items previously updated via Argo or Preassembly (e.g. items with manually assigned DOIs or other customized metadata added via Argo, or items that have already gone through the large file deposit workflow)
+2. Items previously updated via Argo or Preassembly (e.g. items with customized metadata added via Argo, or items that have already gone through the large file deposit workflow)
 
 # Instructions
 
 These instructions assume:
 
 - a druid has been assigned already 
- - if this is a new deposit, the depositor should reserve a Purl and create a draft with all of the metadata
- - if this is an update to an existing item, then nothing should be done within the self-deposit application as Preassembly will create the new version
+ - if this is a new deposit, the depositor should make their initial deposit using the "supply files via Globus" option in the H2 interface. This will create a druid, without files, that can then be updated via Preassembly.
+ - if this is an update to an existing item, then by definition it has a druid
 - the depositor has provided the new or updated files to be accessioned either through Globus or another online service
 - the depositor has confirmed that the files they have provided are complete and constitute a stable version
 
@@ -31,7 +31,7 @@ These instructions do not assume:
 - **For the large-file deposit workflow**: get the despositor's files from the Globus server
   - Using rsync or scp, copy the files from their Globus folder location to the druid folder
     - On the Globus server, using the command line, the files will be found under the `/tank/globus/restricted/sdr_ingest/` directory hierarchy (rather than through the Globus browser URLs)
-  - This requires access to the Globus server (`sul-globus-prod`) so that the files can be copied directly from server to server
+  - This requires access to the Globus server (log in at `globus@sul-globus-prod`) so that the files can be copied directly from server to server
 
 - **For non-Globus submissions**: get the depositor's files from the location provided
   - We would like people to use Globus, but smaller files could be provided in a number of ways outside of Globus (email, attached to the JIRA ticket, etc.)
