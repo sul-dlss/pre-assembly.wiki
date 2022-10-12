@@ -50,11 +50,17 @@ Number of projects by user, descending:
 BatchContext.joins(:user).group(:sunet_id).count.sort_by {|_key, value| value}.to_h
 ```
 
+Number of projects by user in a time frame, descending
+
+```
+ BatchContext.where("batch_contexts.updated_at > ?", DateTime.now.utc - 1.years).joins(:user).group(:sunet_id).count.sort_by {|_key, value| value}.reverse!
+```
+
 List users that make use of `file_manifest.csv` and how many projects have they created that use one: 
 ```
 BatchContext.where(using_file_manifest: true).joins(:user).group(:sunet_id).count.sort_by {|_key, value| value}.to_h
-
 ```
+
 Number of projects by user, in a year increment:
 
 ```
