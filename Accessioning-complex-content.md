@@ -38,7 +38,7 @@ Then you must create a manifest called "file_manifest.csv" listing all of the fi
 The `file_manifest.csv` must be formatted as follows:
 
 ```csv
-object,filename,label,sequence,publish,preserve,shelve,resource_type
+druid,filename,resource_label,sequence,publish,preserve,shelve,resource_type
 oo000oo0001,filename,human-readable label,number,yes/no,yes/no,yes/no,video/audio/image/file/object/media
 ```
 
@@ -46,18 +46,18 @@ Please note that the second line of the CSV above is only providing an example d
 
 The required columns must be labeled exactly as below and are defined as follows:
 
-- **object**: the object folder that contains the files for the given object, must be the same as in the `manifest.csv` (note: all files in the same object should have the same object folder listed in **all** rows for every file in that object) 
+- **druid**: the druid corresponding to the files for the given object. The files must be in a folder where the folder name is the same as the druid. 
 - **filename**: the name of the file found in the `object` identified in the first column; can be multiple rows per object
-- **label**: a human-readable label for the resource (note: all files in the same resource should have the same label)
+- **resource_label**: a human-readable label for the resource (note: all files in the same resource should have the same resource_label)
 - **sequence**: a number indicating the sequence in which the resources should be listed on the PURL, starting from 1.  This column is also used to define when a new resource begins, which is when you have the next sequence listed (e.g. 2) - incrementing the sequence indicates a new resource.  You should make the sequences sequential (e.g. 1,2,3,...) 
 - **publish**: whether the file should be listed on the PURL (yes/no)
 - **preserve**: whether the file should be stored in preservation (yes/no)
 - **shelve**: whether the file should be stored on the digital Stacks (yes/no)
 - **resource_type**: the type that should be given to the resource (note: as with the label, all files in the same resource should have the same resource_type)
 
-In addition, there are two optional columns you can add.  They can be left off the `file_manifest.csv` if not needed, but if you do add these to the header of the csv, be sure to leave the values blank in each row when not needed for that resource/file.
+In addition, there is an optional column you can add.  It can be left off the `file_manifest.csv` if not needed, but if you do add this to the header of the csv, leave this field blank for all the files where you do not wish to assign a value.
 
-- **role**: Any file in a resource can have a specified "role", with the allowed values of "transcription", "annotations", "derivative", or "master".  Any other values will be ignored.  This can be useful for OCR or Geo support.
+- **role**: A file in a resource can have a specified "role", with the allowed values of "transcription", "annotations", "derivative", or "master".  Any other values will be ignored.  This can be useful for OCR or Geo support.
 
 #### Checksums
 
@@ -74,7 +74,7 @@ file245.jpg.md5  <-- a standard md5 text file with "MD5 (file245.jpg) = ee4e90be
 with the following `file_manifest.csv`, 
 
 ```csv
-object,filename,label,sequence,publish,preserve,shelve,resource_type
+druid,filename,resource_label,sequence,publish,preserve,shelve,resource_type
 vd000bj0000,file123.jpg,Video File 1,1,yes,yes,yes,video
 vd000bj0000,file245.jpg,Video File 1,1,yes,yes,yes,video
 ```
@@ -101,14 +101,14 @@ Note that the `.md5` file is NOT listed in the `file_manifest.csv` but is found,
 - You must list any and all files in the `file_manifest.csv` that you want to appear in the content metadata.  Files not listed in the manifest will NOT appear in content metadata even if they exist in the object folder and are staged with the object.
 - Conversely, if you list files in the manifest and they do NOT exist in the object (even if you have a typo in the filename), they will STILL be listed.  The content metadata is built from the manifest and NOT from scanning the object folder, which is different than what happens you do not provide a `file_manifest.csv`
 - If you do not have a sequence of "1" in the first row after the header, content metadata will NOT be generated correctly, so put the files in sequentially when adding to the manifest.
-- Although you do not need to repeat the label and sequence value for each file in the same resource, it is recommended that you do to avoid any unexpected problems.  If you leave repeated `label` and `sequence` values blank in following rows, the value in the `label` column on the line starting the new resource will be used, and the value of the sequence will be assumed to be the same until is incremented.
+- Although you do not need to repeat the resource_label and sequence value for each file in the same resource, it is recommended that you do to avoid any unexpected problems.  If you leave repeated `resource_label` and `sequence` values blank in following rows, the value in the `resource_label` column on the line starting the new resource will be used, and the value of the sequence will be assumed to be the same until is incremented.
 
 #### Example
 
 A real-world example of a media_manifest matching https://purl.stanford.edu/mp830rp2787 is:
 
 ```csv
-object,filename,label,sequence,publish,preserve,shelve,resource_type
+druid,filename,resource_label,sequence,publish,preserve,shelve,resource_type
 mp830rp2787,mp830rp2787_SC1473_s2_Hayman_Warren_Video_pm.mov,"Video file",1,no,yes,no,video
 mp830rp2787,mp830rp2787_SC1473_s2_Hayman_Warren_Video_sl.mp4,"Video file",1,yes,yes,yes,video
 mp830rp2787,mp830rp2787_SC1473_s2_Hayman_Warren_Video_thumb.jp2,"Video file",1,yes,yes,yes,video
@@ -148,7 +148,7 @@ Note that this is only an example to describe how media accessioning works. Many
 
 #### Accessioning content in batches
 
-Content can be accessioned in batches. For a batch of druids, the `file_manifest.csv` must have a line for each file to be accessioned. This list must correspond to the list of objects in the `manifest.csv`.  The object folders do not necessary need to be the same name as druid, but they can be.  The `manifest.csv` includes both the druid (identifer) and the object folder (the folder on disk with the files).  The `file_manifest.csv` only references the object folder -- the druid identifier comes from the `manifest.csv`.
+Content can be accessioned in batches. For a batch of druids, the `file_manifest.csv` must have a line for each file to be accessioned. This list must correspond to the list of objects in the `manifest.csv`. Furthermore, the object folders must be named for the corresponding druids. 
 
 #### Discovery reports
 
