@@ -4,7 +4,7 @@ By default, preassembly will assign generic labels to image content. These are t
 2. Create the manifest.csv
 3. Create a file_manifest.csv in the same folder as the manifest.csv
 
-The file_manifest.csv should include the following headers.
+The file_manifest.csv should include the following headers (which matches the Argo structural CSV format but with fewer columns)
 ```
 druid,resource_label,resource_type,sequence,filename,publish,shelve,preserve
 ```
