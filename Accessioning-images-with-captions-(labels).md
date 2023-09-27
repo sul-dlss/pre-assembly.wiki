@@ -6,15 +6,16 @@ By default, preassembly will assign generic labels to image content. These are t
 
 The file_manifest.csv should include the following headers.
 ```
-object,filename,label,sequence,publish,preserve,shelve,resource_type
+druid,resource_label,resource_type,sequence,filename,publish,shelve,preserve
 ```
-The file_manifest.csv is where you will supply the captions for your images, under the column labeled "label". Each file in your accessioning batch should be listed in the file_manifest.csv 
+
+The file_manifest.csv is where you will supply the captions for your images, under the column labeled "resource_label". Each file in your accessioning batch should be listed in the file_manifest.csv 
 
 The data for each column should consist of the following:
 
-- object: the folder where the file is stored. This corresponds to the "object" column in the manifest.csv
+- druid: the druid of the object (NOTE: this must match the folder the content is in, i.e. object == druid in the regular manifest)
 - filename: the name of the file
-- label: the caption for the image
+- resource_label: the caption for the image
 - sequence: This should be a number representing the order in which the image should appear within the druid (i.e. the first image listed has sequence '1')
 - publish: ("yes"/"no") whether the file should be listed on the Purl
 - preserve: ("yes"/"no") whether the file should be sent to preservation
