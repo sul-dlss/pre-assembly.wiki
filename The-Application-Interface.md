@@ -2,14 +2,14 @@
 
 * Now that all of your content is registered and staged, it's time to go to [the application](https://sul-preassembly-prod.stanford.edu).
 
-![Screen Shot 2022-06-16 at 11 10 48 AM](https://user-images.githubusercontent.com/47137/174137725-b3ef4e51-7c1e-426d-bca5-6ba6957a2abc.png)
-
+![Screen Shot 2023-09-28 at 3 03 05 PM](https://github.com/sul-dlss/pre-assembly/assets/47137/74a7f794-2d5f-4b42-999f-623861029b8d)
 
 * When you first arrive on the main page of the application, you are presented with a form on the left-hand side of the screen and a job history on the right-hand side of the screen.
 
 #### The Job Form
 
-[[https://user-images.githubusercontent.com/8975583/77581842-ab3b5500-6e9b-11ea-8e79-f51c8ed66a1e.png]]
+![Screen Shot 2023-09-28 at 3 03 33 PM](https://github.com/sul-dlss/pre-assembly/assets/47137/cebda224-5bea-4077-a0c4-e486105bfca4)
+
 
 * To prepare a job, there are only seven pieces of information needed
 	* `Project name` [required]
@@ -21,24 +21,24 @@
 		* After the Discovery Report comes back with no errors (this might take several tries), then the `Pre Assembly Run` option can be chosen, but there is another way to do that which we will address later.
 	* `Content structure` [required]
 		* Note: this is not a perfect match to what is offered on the Argo registration screen
-			* `Simple Image` is for any non-book-like image materials
-			* `Simple Book` covers book-like materials
-			* `Book as Image` is for book-like materials that should not be paginated
+			* `Image` is for any non-book-like image materials
+			* `Book` covers book-like materials (choose ltr or rtl for left-to-right or right-to-left orientation books)
+			* `Document` is for documents
 			* `File` is for objects that should be file-download only
 			* `Media` is for material that should be presented in the embedded streaming viewer (audio or visual). Note that if you use the media content type, you must supply a file manifest. ([See instructions](https://github.com/sul-dlss/pre-assembly/wiki/Accessioning-complex-content))
             * `3d` is for 3d objects
+            * `Map` is for map objects
+            * 'Webarchive Seed` is for web archives
 		* If your content doesn't easily fit into one of these categories, please consult with the Accessioning Manager before accessioning the content.
-	* `Bundle dir` [required]
-		* The bundle directory is where your content is stored - this will always take the form `/{storageMount}/{projectDirectory}/{contentDirectory}`
+	* `Staging location` [required]
+		* The staging directory is where your content is stored - this will always take the form `/{storageMount}/{projectDirectory}/{contentDirectory}`
 			* Note the preceding slash in the above model
 			* Your {storageMount} value *must* be in the pre-approved list ([see Consul](https://consul.stanford.edu/display/CollAcc/Content+Mount+Paths)) or you will get an almost immediate error
-	* `Staging style symlink` [optional]
-		* Most projects should not use this option.
-		* If you have questions about whether it is better to symlink or not for your content, please contact the Repository Manager.
-	* `Content metadata creation` [required]
+	* `Processing configuration` [required]
 		* `Default` puts each file in a separate resource in the digital object
-		* `Filename` bundles files with the same filename but different extensions into a single resource (for instance foo.tif and foo.jp2), so this is the preferred method for image and book projects
-		* `Media` uses a special Media manifest to organize the content into custom resource dispositions
+		* `Group by filename` bundles files with the same filename but different extensions into a single resource (for instance foo.tif and foo.jp2), so this is the preferred method for image and book projects
+		* `Group by filename (with pre-existing OCR)` uses a special manifest to organize the content into custom resource dispositions
+        * `I have a file manifest` - check this box if you are supplying an optional file manifest for a complex accessioning project.  Consult this page for more information: https://github.com/sul-dlss/pre-assembly/wiki/Accessioning-images-with-captions-(labels)
 	* `Preserve, Shelve, Publish Settings` [required]
 		* `Default` uses the publish, shelve, and preserve settings that are appropriate to most pre-assembly projects. These settings generally distinguish "access" files from "preservation master" files based on file type and only make the access files available on the Purl. Note that if using the `media` content type, you should use this setting: it will not affect the settings in your `media_manifest.csv` file. 
 		* `Preserve=Yes, Shelve=Yes, Publish=Yes` will make all files in your pre-assembly job available from the Purl as well as send them to preservation storage. Only use this setting if you know that the default settings will not be appropriate for your pre-assembly job, and that all files in the job should be made available online. If in doubt about whether to use this setting, please contact the Repository Manager.
