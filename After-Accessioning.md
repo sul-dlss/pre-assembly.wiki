@@ -1,8 +1,15 @@
 ### What Happens After My Job Completes?
 
-* Once the Preassembly Job completes and you see "Preassembly completed", that means that all of your content has been handed off to an automated accessioning process - it does not mean full accessioning is complete.  You will receive a first email indicating that the pre-assembly job is complete.  You will be able to track success and failure of the accessioning process for each of your items in [Argo](https://argo.stanford.edu).
+* Once the Preassembly Job completes and you see "Job complete", that means that all of your content has been handed off to an automated accessioning process - it does not mean full accessioning is complete. You will be able to track success and failure of the accessioning process for each of your items in [Argo](https://argo.stanford.edu).
 
 * When the actual accessioning process is complete, the Preassembly Job will show a new status: "Accessioning complete", and you will receive an email.
+
+* If there are errors either during the initial preassembly job or the accessioning process (or both), this will be indicated in the status reported in Preassembly when the job is complete:
+
+> * Job complete (with Preassembly errors)
+> * Job complete (with accessioning errors)
+> * Job complete (with Preassembly and accessioning errors)
+> * Discovery report complete (with errors)
 
 * After the accessioning process finishes, you have a few final responsibilities: to report to the content owners or stakeholders, to close the accessioning ticket, and to remove your accessioned content from the storage server.
 
