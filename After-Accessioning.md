@@ -1,8 +1,6 @@
 ### What Happens After My Job Completes?
 
-* Once the Preassembly Job completes and you see "Job complete", that means that all of your content has been handed off to an automated accessioning process - it does not mean full accessioning is complete. You will be able to track success and failure of the accessioning process for each of your items in [Argo](https://argo.stanford.edu).
-
-* When the actual accessioning process is complete, the Preassembly Job will show a new status: "Accessioning complete", and you will receive an email.
+* Once the Preassembly job and accessioning completes you see "Job completed".
 
 * If there are errors either during the initial preassembly job or the accessioning process (or both), this will be indicated in the status reported in Preassembly when the job is complete:
 
