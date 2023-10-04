@@ -8,5 +8,5 @@ When the user is prevented from creating new Globus Access Rules they will be gi
 2. Delete the staging locations for these GlobusDestinations when there are no contents in the staging location directory.  
 
 ```shell
-bin/rake globus:prune_access[edsu]
+RAILS_ENV=production bin/rake globus:prune_access[edsu]
 ```
