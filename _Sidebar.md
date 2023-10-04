@@ -16,3 +16,4 @@
   * [Using preassembly for self-deposited content](https://github.com/sul-dlss/pre-assembly/wiki/Using-preassembly-for-%22self-deposit%22-content-(originating-from-Hydrus-or-H2))
 ----------
   * [Usage Statistics (Getting them)](https://github.com/sul-dlss/pre-assembly/wiki/Getting-statistics-on-Usage)
+  * [Managing Globus](https://github.com/sul-dlss/pre-assembly/wiki/globus-management)
