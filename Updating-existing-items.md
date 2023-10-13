@@ -122,6 +122,15 @@ The discovery report will show you the changes that will be made to the object. 
 
 <img width="1389" alt="Screenshot 2023-10-13 at 4 08 13 PM" src="https://github.com/sul-dlss/pre-assembly/assets/8975583/26b97920-2a9e-4cff-b927-251fd016b38c">
 
+In this example, the report is showing me the changes I've made, namely:
+
+- updating a file in jq399nx1812
+- removing two files from jq399nx1812
+- adding a new file to nx301cp7407
+- updating a file in ww089xf7663
+
+Note: when submitting a new TIFF file, as in this set of updates, the system will also update the corresponding JP2 to reflect the new TIFF.
+
 #### Running Preassembly
 
-If the list looks correct and there are no errors on the discovery report, proceed to Preassembly by clicking the "Run Preassembly" button at the bottom of the discovery report page.
+If the list looks correct and there are no errors on the discovery report, proceed to Preassembly by clicking the "Run Preassembly" button at the bottom of the discovery report page. This will trigger Preassembly to send the new/modified files to SDR along with the structural metadata that indicates that the remaining file should not be changed.
