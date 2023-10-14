@@ -150,7 +150,7 @@ Note: when submitting a new TIFF file, as in this set of updates, the system wil
 
 ### Run Preassembly
 
-If the list looks correct and there are no errors on the discovery report, proceed to Preassembly by clicking the "Run Preassembly" button at the bottom of the discovery report page. This will trigger Preassembly to send the new/modified files to SDR along with the structural metadata that indicates that the remaining file should not be changed.
+If the list looks correct and there are no errors on the discovery report, proceed to Preassembly by clicking the "Run Preassembly" button at the bottom of the discovery report page. This will trigger Preassembly to send the new/modified files to SDR along with the structural metadata that indicates that the remaining files should not be changed.
 
 ## Troubleshooting
 
