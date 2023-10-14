@@ -80,7 +80,7 @@ Once you've obtained the CSV, edit it as needed to reflect the updates you are g
     - Note that if the **only** change you're making is to remove files, you can do this in Argo without using Preassembly
 - Finally, save the new CSV as "file_manifest.csv"
 
-#### Staging your files
+### Staging your files
 
 Once you've created the new file_manifest.csv you are ready to stage your files for Preassembly. The steps for staging files for updates are no different than the steps for staging files when accessioning an object for the first time, with one exception: **you only need to include the files that are being added or modified** 
 
@@ -148,7 +148,7 @@ In this example, the report is showing me the changes I've made, namely:
 
 Note: when submitting a new TIFF file, as in this set of updates, the system will also update the corresponding JP2 to reflect the new TIFF.
 
-#### Running Preassembly
+### Running Preassembly
 
 If the list looks correct and there are no errors on the discovery report, proceed to Preassembly by clicking the "Run Preassembly" button at the bottom of the discovery report page. This will trigger Preassembly to send the new/modified files to SDR along with the structural metadata that indicates that the remaining file should not be changed.
 
