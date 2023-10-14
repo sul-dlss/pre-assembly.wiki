@@ -124,7 +124,7 @@ ww089xf7663,Page 5,image,5,ww089xf7663_0005.tif,ww089xf7663_0005.tif,no,no,yes,w
 ww089xf7663,Page 5,image,5,ww089xf7663_0005.jp2,ww089xf7663_0005.jp2,yes,yes,no,world,world,,image/jp2,
 ```
 
-#### Run the discovery report
+### Run the discovery report
 
 After staging your files and manifests, create a new "project" and run a discovery report. Since you are using a file_manifest.csv:
 
@@ -148,7 +148,7 @@ In this example, the report is showing me the changes I've made, namely:
 
 Note: when submitting a new TIFF file, as in this set of updates, the system will also update the corresponding JP2 to reflect the new TIFF.
 
-### Running Preassembly
+### Run Preassembly
 
 If the list looks correct and there are no errors on the discovery report, proceed to Preassembly by clicking the "Run Preassembly" button at the bottom of the discovery report page. This will trigger Preassembly to send the new/modified files to SDR along with the structural metadata that indicates that the remaining file should not be changed.
 
