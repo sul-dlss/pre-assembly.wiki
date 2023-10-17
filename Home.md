@@ -2,20 +2,32 @@
 
 Welcome to the Preassembly Application!
 
-For users of the application, please consult the user documentation listed in the sidebar.
+For returning users of the application, please consult the user documentation listed in the sidebar. Note that most SDR 
 
-Preassembly refers to the process of submitting content (files) to the Stanford Digital Repository (SDR) so that the files then get shaped into a structured digital object (such as a "book" or "image") via a process known locally as "Assembly" - hence the name, Preassembly. Preassembly jobs process content (files) and structure ("image", "book", etc.) only; to update descriptive metadata, please use Argo.
+Preassembly is an application for depositing files into the Stanford Digital Repository (SDR). It is open to staff of the Stanford University Libraries and is designed to work in conjunction with another SDR application called Argo. 
 
-To accession files into the SDR using Preassembly, you must first copy the files to one of a set of [specific "staging" locations internal to the library's systems](https://consul.stanford.edu/pages/viewpage.action?title=Content+Mount+Paths&spaceKey=CollAcc). The Preassembly application does not currently support direct file uploads via the web. Instead, it takes files from the location where they have been staged and copies them into the SDR. This makes it possible for Preassembly to support both smaller accessioning jobs and larger batches of over 1000 objects and/or over 1 TB of data.
+The basic outline of the deposit process is as follows:
 
-Once a Preassembly batch has been staged and prepared for accessioning, the actual accessioning process is initiated via the Preassembly web application. Users fill out a brief web form where they specify the location of the files to be accessioned (the "staging" location) and the type of content to be accessioned ("book", "image", etc.).
+- Use Argo to "register" items: this assigns them unique repository identifiers
+- Organize and stage your files for deposit
+- Use Preassembly to deposit the files
+- Review the results using Argo
 
-The application supports two related but distinct types of job:
-- Discovery Report Job 
-  - Discovery reports analyze the batch of files to be accessioned and check for possible errors such as empty files or mistyped druids.
-- Preassembly Job
-  - Preassembly jobs start the actual accessioning process. Generally, a Preassembly job should only be run following a successful discovery report for that same batch. 
+Preassembly can also be used to update existing items. The process is much the same as above, except that the items won't need to be registered a second time. Once created, each item retains its repository identifier throughout its lifecycle. When an item is updated, historical versions of its files and metadata are retained in the repository's preservation system.
 
-Once submitted via the web form, the job will run on its own and send you an email when it's complete. If a Preassembly job partially executes and fails, it can usually be "restarted": the successfully processed objects will not be reprocessed and the job will pick up where it left off. 
+## The Preassembly approach
 
-Preassembly can be run multiple times for the same item. If you need to modify the content for an item that has already been accessioned, you can run Preassembly on that object again. The only requirement for Preassembly to start is that an object have a status of "Registered" or "Accessioned" before running the Preassembly job.
+Preassembly is designed around processing batches of content. A batch can be anywhere from a single item to thousands of items totaling multiple terabytes of data. No matter the size of the batch, the Preassembly deposit process is always the same: 
+
+- users arrange files into folders (one folder per item)
+- place those folders on a file share which the Preassembly app can access
+- and then submit a web form through the Preassembly app that contains instructions for how the batch should be processed.
+- Preassembly then copies the files from the file share and deposits them into the SDR
+
+Because Preassembly is designed for library staff use, it is integrated with library-managed file shares. Users have multiple options for how to submit files to Preassembly. Depending on the user's departmental affiliation, they may be able to use their one department's server. Alternative, users have the option of transferring files via FTP or using a file transfer tool called Globus, which is designed for sharing files within university networks. [The process of staging files for deposit is explained further on its own page.](https://github.com/sul-dlss/pre-assembly/wiki/Content-Staging)
+
+## About the name "Preassembly"
+
+The name "Preassembly" is a legacy of the application's origin as an internal application within the Digital Library Systems and Services department. The process of depositing files into the repository involved a step called "Assembly", which preceded ingest into the repository. "Assembly" was the assembling of files and metadata into "digital objects", which is the generic term for the unit of information that the repository stores. In that context, "Preassembly" referred to steps taken before Assembly - literally, "Pre-Assembly."
+
+In the future the application may be given a name that is less specifically tied to internal processes. 
