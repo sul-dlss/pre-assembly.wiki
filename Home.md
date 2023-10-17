@@ -2,7 +2,7 @@
 
 Welcome to the Preassembly Application!
 
-For returning users of the application, please consult the user documentation listed in the sidebar. Note that most SDR 
+For returning users of the application, please consult the user documentation listed in the sidebar.
 
 Preassembly is an application for depositing files into the Stanford Digital Repository (SDR). It is open to staff of the Stanford University Libraries and is designed to work in conjunction with another SDR application called Argo. 
 
