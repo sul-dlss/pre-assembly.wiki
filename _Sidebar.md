@@ -1,5 +1,6 @@
 ## User Documentation
   * [Getting Started](https://github.com/sul-dlss/pre-assembly/wiki/Getting-Started)
+  * [Deposit workflow overview](https://github.com/sul-dlss/pre-assembly/wiki/Deposit-workflow-overview)
   * [Content Registration](https://github.com/sul-dlss/pre-assembly/wiki/Content-Registration)
   * [Content Staging](https://github.com/sul-dlss/pre-assembly/wiki/Content-Staging)
   * [Creating A Manifest](https://github.com/sul-dlss/pre-assembly/wiki/Creating-A-Manifest)
