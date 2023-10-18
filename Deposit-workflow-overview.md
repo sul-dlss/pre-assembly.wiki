@@ -4,18 +4,18 @@
 
 Then:
 
-1. Gather a list of the druids (digital repository identifiers) for the items you will be depositing
+### 1. Gather a list of the druids (digital repository identifiers) for the items you will be depositing
 
 - If creating new items, register your content in Argo first in order to create the druids [see [Argo registration instructions](https://consul.stanford.edu/display/DLSSDOCS/Argo+-+Registration+Form+User+Documentation)]
 - If updating existing items, check Argo to make sure that they have the "Processing status" of "Accessioned" 
 
-2. Organize your content for deposit
+### 2. Organize your content for deposit
 
 - Organize your content into folders, with each folder representing the content for a single item
 - Create a manifest listing the druids and folders to be deposited. This is analogous to a shipping manifest and is used to route and track your deposit. [[Instructions](https://github.com/sul-dlss/pre-assembly/wiki/Creating-A-Manifest)]
 - Place the content in a location where the Preassembly application can access it. See "[Content staging](https://github.com/sul-dlss/pre-assembly/wiki/Content-Staging)] for detailed instructions.
 
-3. Use the Preassembly web application to make your deposit
+### 3. Use the Preassembly web application to make your deposit
 
 Once your content has been organized and staged, you are ready to run the Preassembly web application.
 
