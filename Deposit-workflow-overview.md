@@ -1,6 +1,6 @@
 ## Overview of the basic deposit workflow
 
-- Make sure that you have the appropriate background knowledge and permissions as outlined in "[Getting Started](https://github.com/sul-dlss/pre-assembly/wiki/Getting-Started)"
+Make sure that you have the appropriate background knowledge and permissions as outlined in "[Getting Started](https://github.com/sul-dlss/pre-assembly/wiki/Getting-Started)".
 
 Then:
 
