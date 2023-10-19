@@ -1,4 +1,4 @@
-## User Documentation
+## Documentation
   - [Getting started](https://github.com/sul-dlss/pre-assembly/wiki/Getting-Started)
   - [Deposit workflow overview](https://github.com/sul-dlss/pre-assembly/wiki/Deposit-workflow-overview)
   - [Content registration](https://github.com/sul-dlss/pre-assembly/wiki/Content-Registration)
