@@ -50,7 +50,7 @@ Each of the folders with names like `jh486mk1405` represent a single SDR item. I
     └── RobertsCET.tif
 ```
 
-### Suggestions for command-line users
+### Using the command-line to batch organize files into folders
 
 Some users have found the following advice helpful for automating the organization of files into folders using the Bash/Linux command line.
 
@@ -65,6 +65,8 @@ Some users have found the following advice helpful for automating the organizati
 `while read druid filename; do mv /{stagingMount}/{projectFolder}/{fileFolder}/"$filename" content/"$druid"; done <filenames.txt`
 
 ## Creating the manifest file(s)
+
+### Creating the manifest.csv file
 
 A `manifest.csv` file is required for all Preassembly deposits. This file has a dual purpose: it is an inventory or all items to be deposited in a single batch, and it is a device used to match druid identifiers to specific folders.
 
@@ -99,15 +101,27 @@ The `manifest.csv` for a batch of items where folder names follow a non-druid pa
 ```
 In this example, the folders with the files in them are named "Pamphlet 01" and "Pamphlet 02". The manifest.csv tells Preassembly to look in these folders for the files matching the repository identifiers in the first column.
 
+### Creating the file_manifest.csv
+
+As noted above, the `file_manifest.csv` is an additional manifest file that lists every file in a deposit, in contrast to the `manifest.csv` which lists only the folders and items in a deposit. The `manifest.csv` file is adequate for deposits that make use of Preassembly's default settings for processing simple items, such as images, books, PDF documents, and files. The `manifest.csv` is not adequate for more complex processing where you need more granular control over how each file is treated. In those cases, a `file_manifest.csv` must be included in the deposit, as this file manifest contains instructions for how each file should be processed.
+
+Types of deposit where a file manifest is required:
+
+- Media deposits (audio and/or video) or deposits of other complex types of context (such as disk images) ([detailed instructions](https://github.com/sul-dlss/pre-assembly/wiki/Accessioning-complex-content))
+- Updates to existing objects where you are adding or modifying specific files ([detailed instructions](https://github.com/sul-dlss/pre-assembly/wiki/Updating-existing-items))
+- Anything else requiring customizing metadata, such as providing captions for images ([detailed instructions](https://github.com/sul-dlss/pre-assembly/wiki/Accessioning-images-with-captions-(labels))
+
+Detailed instructions for how to prepare file manifests for these scenarios are provided on their own wiki pages, linked from the list above or in the documentation sidebar.
+
 ### Manifest formatting guidelines
 
   - Make sure each druid is listed only once
   - Do not leave any lines blank
   - Make sure to include the "druid,object" header
  
-### Suggestion for command-line users
+### Using the command line to create a manifest.csv
 
-Some users have found the following advice helpful for automating the organization of files into folders using the Bash/Linux command line.
+Some users have found the following advice helpful for automating the creation of the `manifest.csv` using the Bash/Linux command line.
 
 It is also possible to generate the manifest from a list of druids via the command line. With a file called druids.txt containing one druid per line in the current folder: `sed 's/\(^.*$\)/\1,\1/' <druids.txt  >>content/manifest.csv` This will generate a file called `manifest.csv` within the `content` folder, but without the `druid,object` header, which needs to be added to the file manually.
 
