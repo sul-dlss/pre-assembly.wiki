@@ -154,6 +154,41 @@ The choice of a staging location ultimately comes down to a number of factors:
 
 ### Using a departmental share
 
+If you are member of one of the following departments, you may be able to use a departmental file share as a Preassembly staging source:
+
+- Archive of Recorded Sound
+- Maps
+- Music Library
+- Special Collections and University Archives
+
+Due to the nature of file shares, the exact name of the share on your workstation or laptop may vary. Under Windows, it may be mounted as a specific drive letter (like "Z:\") rather than as a named location like "/ars" (for Archive of Recorded Sound and Music Library materials). Please review the [list of staging locations on Consul](https://consul.stanford.edu/display/CollAcc/Content+Mount+Paths) to see if one of them applies to your situation, and contact the Repository Manager if you have questions.
+
+Once you've identified a staging location to use with Preassembly, the final steps for staging your content is to copy your files to the staging location, making sure that you follow the guidelines above regarding manifests and folder organization. You can of course organize your files after copying them to the staging location. The important point is that the files must be organized and present on a staging location before you can run Preassembly.
+
 ### Using Globus
 
+[Globus](https://globus.stanford.edu/) is a file transfer service that is available to anyone with an active Stanford SUNet ID. Similar to cloud file management services, Globus supports either uploading files using the browser or uploading files by installing a client application on your machine. Unlike commercial cloud services, the library's installation of Globus is managed by the library itself.
+
+To use Globus with Preassembly, follow these steps:
+
+1. Go the Preassembly application and click on the button labeled "Request Globus Link".
+  - This will create a location in Globus where you can place your files.
+  - It will also open a new browser tab showing that location.
+  - Note: you may be prompted to allow popups from the Preassembly website in order to view the link
+2. Transfer files to the Globus location, making sure that you follow the guidelines above regarding manifests and folder organization
+  - Detailed descriptions of how to copy files into the Globus staging location will be documented on their own page
+3. Once your files have been staged in Globus, you are ready to move on to Preassembly
+
 ### Using the Preassembly server
+
+If neither a departmental share nor Globus will work for you, you have the option to connect directly to the Preassembly server. Doing so requires some familiarity with SFTP or command-line copying tools like `rsync`, and requires special configuration. [Instructions for connecting to Preassembly are available on Consul.](https://consul.stanford.edu/pages/viewpage.action?pageId=162890764)
+
+Once on the Preassembly server:
+
+1. Start at this path: `/dor/staging`
+2. Create a folder for yourself if you haven't done so already.
+  - This is a shared location so it's better if you keep all your work within a folder associated with your name or SUNet ID.
+  - Example: `[my-name]-accessions`, a folder at the full path `/dor/staging/[my-name]-accessions`
+3. Using SFTP or rsync, copy your manifests and item folders onto that path
+  - Example: If I had a folder named "pamphlets-batch-1" that contained item folders and a manifest, then I would end up with a folder at `/dor/staging/[my-name]-accessions/pamphlets-batch-1" as my staging location
+
