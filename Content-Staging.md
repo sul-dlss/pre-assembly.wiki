@@ -8,7 +8,7 @@
 
 There is one prerequisite to staging your content: you must have digital repository identifiers for each item your are depositing or updating. If you do not yet have these identifiers, you must create them through a process called [registration](https://consul.stanford.edu/display/DLSSDOCS/Argo+-+Registration+Form+User+Documentation).
 
-## Organizing your files
+## 1. Organizing your files
 
 No matter how you transfer files into the SDR, when staging your files you should always follow the same organizational structure:
 
@@ -64,7 +64,7 @@ Some users have found the following advice helpful for automating the organizati
     - To move the files from the content directory into the corresponding druid directories, substitute the file path to the folder containing the files in the following:
 `while read druid filename; do mv /{stagingMount}/{projectFolder}/{fileFolder}/"$filename" content/"$druid"; done <filenames.txt`
 
-## Creating the manifest file(s)
+## 2. Creating the manifest file(s)
 
 ### Creating the manifest.csv file
 
@@ -125,7 +125,7 @@ Some users have found the following advice helpful for automating the creation o
 
 It is also possible to generate the manifest from a list of druids via the command line. With a file called druids.txt containing one druid per line in the current folder: `sed 's/\(^.*$\)/\1,\1/' <druids.txt  >>content/manifest.csv` This will generate a file called `manifest.csv` within the `content` folder, but without the `druid,object` header, which needs to be added to the file manually.
 
-## Copying folders and files to a staging location
+## 3. Copying folders and files to a staging location
 
 Preassembly has been set up to "get" files from certain shared storage locations, known as "staging locations". Once files are placed on a staging location, Preassembly then accesses those files and copies them into the SDR. This makes it possible to process batches of items by placing the items in a single staging location rather than having to upload them individually through the browser.
 
