@@ -10,6 +10,8 @@ Follow these steps to stage files using Globus:
 
 If this is your first time using Globus, you will need to be finish setting up a Globus account. Anyone with an active SUNet ID can use Globus, but accounts are not fully set up until the first time you use the services. Follow the [instructions provided by Stanford University IT](https://globus.stanford.edu/accounts/create.html) to configure your account.
 
+***
+
 ## Creating a Globus location
 
 To create a Globus location
@@ -33,6 +35,8 @@ You should now see the following:
 - An updated Preassembly home page showing the Globus link URL in the field for the staging location
 ><img width="800" alt="preassembly-after-link" src="https://github.com/sul-dlss/pre-assembly/assets/8975583/c26c47a2-24e2-4f12-946e-4de6956282fa">
 
+***
+
 ## Important points about Globus locations
 
 ### Globus links are temporary
@@ -49,6 +53,8 @@ Please request one link per accessioning batch.
 ### Globus links do not have to be used immediately
 
 Once a Globus link has been created, your browser will open that link automatically. You may begin to add files to the new location immediately, but you are also free to close the browser tab and return to the link later. Each link is a unique URL that will always return to the same location (until the link expires according to the criteria outlined above).
+
+***
 
 ## Transferring files into the Globus location
 
@@ -95,11 +101,11 @@ This will begin a transfer of the files using the client installed on your machi
 
 First, you must connect your Globus account to your Stanford Google Drive account. This service is managed by University IT and only works with your Stanford account, not other Google accounts. Please see the [instructions provided by University IT](https://globus.stanford.edu/cloud/drive.html), which include important notes about the limits of the Google Drive service.
 
-- Once your Google Drive account is connected, you can access it as a collection in the Globus interface.
+Once your Google Drive account is connected, you can access it as a collection in the Globus interface.
 
 > <img width="1578" alt="google-drive-in-globus" src="https://github.com/sul-dlss/pre-assembly/assets/8975583/ca698427-6f16-4780-b9f3-174366c6c6dc">
 
-- Once you've selected your Google Drive location, the steps are similar to those outlined in the section above regarding use of the Globus client:
+Once you've selected your Google Drive location, the steps are similar to those outlined in the section above regarding use of the Globus client:
 
 - Navigate to the location on your Google Drive where you've placed your content to be accessioned.
 - Select the manifest file(s) and the item folders.
@@ -108,6 +114,8 @@ First, you must connect your Globus account to your Stanford Google Drive accoun
 - Once the file transfer is complete, select the pane with the Preassembly location and then click on "Refresh list" to update the view. Your files should now appear in both panes.
 
 - If the file organization looks correct, you are ready to move on to filling out the Preassembly web form.
+
+***
 
 ### Using the Globus file/folder upload option
 
@@ -119,11 +127,15 @@ The upload option can be found in the "bar" in the middle of the Globus web inte
 
 When using this option, you must keep your browser tab open while uploads are in progress, and you will need to upload each item folder individually. Consequently, it is not recommended for batches that contain many items. The Globus client and Google Drive options also provide more levels of protection in terms of data integrity.
 
+***
+
 ## Organizing files on Globus
 
 Globus provides some rudimentary file management options, including the ability to move, rename, and delete files or folders. If you determine that you have not arranged your content appropriately after copying it into the Globus location, you may be able to remediate your data without having to re-upload any files.
 
 However, you may find Globus less flexible or responsive than organizing files on your own computer or in Google Drive. As such, it is best to make sure your items already meet the guidelines for organizing content before transferring them to Globus.
+
+***
 
 ## Links to Globus documentation provided by University IT
 
