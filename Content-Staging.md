@@ -8,6 +8,12 @@
 
 There is one prerequisite to staging your content: you must have digital repository identifiers for each item your are depositing or updating. If you do not yet have these identifiers, you must create them through a process called [registration](https://consul.stanford.edu/display/DLSSDOCS/Argo+-+Registration+Form+User+Documentation).
 
+## Outline of the staging process
+
+1. [Organize your files](https://github.com/sul-dlss/pre-assembly/wiki/Content-Staging#1-organizing-your-files)
+2. [Create the manifest(s)](https://github.com/sul-dlss/pre-assembly/wiki/Content-Staging#2-creating-the-manifest-files)
+3. [Copy files to a staging location](https://github.com/sul-dlss/pre-assembly/wiki/Content-Staging#3-copying-folders-and-files-to-a-staging-location)
+
 ## 1. Organizing your files
 
 No matter how you transfer files into the SDR, when staging your files you should always follow the same organizational structure:
@@ -123,7 +129,7 @@ Detailed instructions for how to prepare file manifests for these scenarios are 
 
 Some users have found the following advice helpful for automating the creation of the `manifest.csv` using the Bash/Linux command line.
 
-It is also possible to generate the manifest from a list of druids via the command line. With a file called druids.txt containing one druid per line in the current folder: `sed 's/\(^.*$\)/\1,\1/' <druids.txt  >>content/manifest.csv` This will generate a file called `manifest.csv` within the `content` folder, but without the `druid,object` header, which needs to be added to the file manually.
+Create a file called druids.txt containing one druid per line. In the same folder that contains druids.txt, use this command to create the manifest.csv: `sed 's/\(^.*$\)/\1,\1/' <druids.txt  >>content/manifest.csv` This will generate a file called `manifest.csv` within the `content` folder, but without the `druid,object` header. Edit that file to add the `druid,object` header.
 
 ## 3. Copying folders and files to a staging location
 
