@@ -17,12 +17,11 @@ Accessioning is a two step process:
 
 Small Preassembly jobs, consisting of a few items and less than 1 GB of content, can finish in a matter of minutes. Large Preassembly jobs, consisting of hundreds or thousands of items and multiple terabytes of content will run for days. You do not need to keep the application window open while discovery report and Preassembly jobs are running. Preassembly will email you when your jobs are complete.
 
-
 ***
 
 ## The Job Form
 
-> ![Screen Shot 2023-09-28 at 3 03 33 PM](https://github.com/sul-dlss/pre-assembly/assets/47137/cebda224-5bea-4077-a0c4-e486105bfca4)
+> <img width="822" alt="preassembly-job-form" src="https://github.com/sul-dlss/pre-assembly/assets/8975583/592c7c6c-11a2-4a56-9da2-cae5bbd54e7f">
 
 * To prepare a job, supply the following information
 	* `Project name` [required]
