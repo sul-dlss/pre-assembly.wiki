@@ -1,4 +1,4 @@
-## The discovery report: the first step in accessioning
+## Step 1: The discovery report
 
 Once you've submitted your discovery report job [through the Preassembly web form](https://github.com/sul-dlss/pre-assembly/wiki/The-Application-Interface) it will run in the background. The system will email when the job is complete. Depending on the number of objects and files in your job, the report can take minutes or many hours to generate. Please wait for the job to complete before running Preassembly.
 
@@ -18,7 +18,7 @@ To run a new discovery report after addressing errors in the manifest(s) or file
 
 Note that there may be cases where you conclude that an error in the discovery report can only be fixed by filling out the Preassembly web form again. Such errors could be the result of choosing an incompatible option on the web form, such as indicating that you "have a file manifest" when you only have a `manifest.csv`. In that case, you should start a new "Project" and fill out the form again with the desired settings in order to create a new discovery report. The old Project with the incorrect settings should not be used again.
 
-## The Preassembly job: starting accessioning
+## Step 2: The Preassembly job
 
 If your discovery report shows no errors, click the Run Preassembly button at the bottom of the page and the Preassembly job will run immediately, using the same settings you entered on the form when you created the discovery report. As with the discovery report, you will get an email when the job is complete and you do not need to leave your browser open. 
 
