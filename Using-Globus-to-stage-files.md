@@ -129,6 +129,19 @@ When using this option, you must keep your browser tab open while uploads are in
 
 ***
 
+## Copying your Globus link
+
+If you have not bookmarked your Globus link after it's first created, you can always copy the link from within the Globus interface. To copy the link: 
+
+- Go to your Globus location 
+- Click on the link icon in the middle bar (between the two panes) 
+- Use the clipboard icon to copy the URL to your clipboard  
+> <img width="832" alt="copy-globus-link" src="https://github.com/sul-dlss/pre-assembly/assets/8975583/2585ce5c-a107-4d54-ab34-70e5841e30da">
+
+You will need this link when you fill out the Preassembly web form.
+
+***
+
 ## Organizing files on Globus
 
 Globus provides some rudimentary file management options, including the ability to move, rename, and delete files or folders. If you determine that you have not arranged your content appropriately after copying it into the Globus location, you may be able to remediate your data without having to re-upload any files.
