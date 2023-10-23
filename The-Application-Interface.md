@@ -20,10 +20,9 @@ Small Preassembly jobs, consisting of a few items and less than 1 GB of content,
 
 ***
 
-
 ## The Job Form
 
-![Screen Shot 2023-09-28 at 3 03 33 PM](https://github.com/sul-dlss/pre-assembly/assets/47137/cebda224-5bea-4077-a0c4-e486105bfca4)
+> ![Screen Shot 2023-09-28 at 3 03 33 PM](https://github.com/sul-dlss/pre-assembly/assets/47137/cebda224-5bea-4077-a0c4-e486105bfca4)
 
 * To prepare a job, supply the following information
 	* `Project name` [required]
@@ -32,29 +31,36 @@ Small Preassembly jobs, consisting of a few items and less than 1 GB of content,
 		* Hint: It's often easiest to use the accessioning ticket number for the Project Name - and makes it easier for the accessioning manager to track your job
 	* `Job type` [required]
 		* You must always start with the `Discovery Report` in order to make sure that your job is valid and able to be accessioned
-		* Do not choose `Pre Assembly Run` without first running a discovery report.
+		* Do not choose `Pre Assembly Run` without first running a discovery report
+                * In most cases, you will not need to fill out the form again to run a Preassembly job. Instead, you will run it directly from the page where you view your discovery report.
 	* `Content structure` [required]
 		* `Image` is for any non-book-like image materials
 		* `Book` covers book-like materials (choose ltr or rtl for left-to-right or right-to-left orientation books)
-		* `Document` is for documents
-		* `File` is for objects that should be file-download only
-		* `Media` is for material that should be presented in the embedded streaming viewer (audio or visual). Note that if you use the media content type, you must supply a file manifest. ([See instructions](https://github.com/sul-dlss/pre-assembly/wiki/Accessioning-complex-content))
+		* `Document` is for PDF files
+		* `File` is for items that will be displayed as a file listing
+		* `Media` is for material that should be presented in the embedded streaming viewer (audio or video). Note that if you use the media content type, you must supply a file manifest. ([See instructions](https://github.com/sul-dlss/pre-assembly/wiki/Accessioning-complex-content))
             * `3d` is for 3d objects
-            * `Map` is for map objects
-            * 'Webarchive Seed` is for web archives
+            * `Map` is for map objects and is essentially the same type as "image"
+            * 'Webarchive Seed` is for web archive seed objects
 		* If your content doesn't easily fit into one of these categories, please consult with the Repository Manager before accessioning the content.
 	* `Staging location` [required]
-		* The staging directory is where your content is stored - this will always take the form `/{storageMount}/{projectDirectory}/{contentDirectory}`
-			* Note the preceding slash in the above model
-			* Your {storageMount} value *must* be in the pre-approved list ([see Consul](https://consul.stanford.edu/display/CollAcc/Content+Mount+Paths)) or you will get an almost immediate error
+		* The staging directory is the location where you put your files and manifest
+                * This can be either a Globus link or a directory path to a shared mount
+                * If it is a directory path
+                        * This will always take the form `/{storageMount}/{path to location of files and manifest}`
+			* Your {storageMount} value *must* be in the pre-approved list ([see Consul](https://consul.stanford.edu/display/CollAcc/Content+Mount+Paths))
+                * If your location is a Globus link
+                        - Paste the link directly into the box
+                        - If you are not sure how to find your link, [follow these instructions](https://github.com/sul-dlss/pre-assembly/wiki/Using-Globus-to-stage-files#copying-your-globus-link)
 	* `Processing configuration` [required]
 		* `Default` puts each file in a separate resource in the digital object
-		* `Group by filename` bundles files with the same filename but different extensions into a single resource (for instance foo.tif and foo.jp2), so this is the preferred method for image and book projects
-		* `Group by filename (with pre-existing OCR)` uses a special manifest to organize the content into custom resource dispositions
-        * `I have a file manifest` - check this box if you are supplying an optional file manifest for a complex accessioning project.  Consult this page for more information: https://github.com/sul-dlss/pre-assembly/wiki/Accessioning-images-with-captions-(labels)
+		* `Group by filename` bundles files with the same filename but different extensions into a single resource (for instance foo.tif and foo.pdf), so this is the preferred method for image and book items where multiple files exist for each page or image 
+		* `Group by filename (with pre-existing OCR)` is intended for content where OCR files have been generated in ALTO format and will be included alongside images in the same accessioning batch
+        * `I have a file manifest` - check this box if you are supplying a file manifest for media or other complex items, updates to existing items, or in any other situation where you choose to use a file manifest for an accessioning project.
 	* `Preserve, Shelve, Publish Settings` [required]
 		* `Default` uses the publish, shelve, and preserve settings that are appropriate to most pre-assembly projects. These settings generally distinguish "access" files from "preservation master" files based on file type and only make the access files available on the Purl. Note that if using the `media` content type, you should use this setting: it will not affect the settings in your `media_manifest.csv` file. 
 		* `Preserve=Yes, Shelve=Yes, Publish=Yes` will make all files in your pre-assembly job available from the Purl as well as send them to preservation storage. Only use this setting if you know that the default settings will not be appropriate for your pre-assembly job, and that all files in the job should be made available online. If in doubt about whether to use this setting, please contact the Repository Manager.
 		
-* Once you have filled out the form correctly and clicked the `Submit` button, a job will be created and will appear in the right-hand `Recent jobs` column.
-* You can refresh the page, impatiently, to watch your job status changes from `Waiting` to `Running` to `Completed`.  OR you can just walk away... the system will email you when your report (or preassembly run) is complete.  Note that the page does not auto-refresh when a job status changes, you need to refresh the webpage yourself.  Note that if the entire job fails to start or the job completes but there was an error during the run, the status will indicate this.
+* Once you have filled out the form and clicked the `Submit` button, a job will be created and will appear in the right-hand `Recent jobs` column.
+* Preassembly will send you an email when your job is complete.
+* You can also return to the Preassembly application and check the status by clicking on the link to the job.
