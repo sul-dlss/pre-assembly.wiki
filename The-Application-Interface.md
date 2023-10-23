@@ -59,7 +59,7 @@ Small Preassembly jobs, consisting of a few items and less than 1 GB of content,
 	* `Preserve, Shelve, Publish Settings` [required]
 		* `Default` uses the publish, shelve, and preserve settings that are appropriate to most pre-assembly projects. These settings generally distinguish "access" files from "preservation master" files based on file type and only make the access files available on the Purl. Note that if using the `media` content type, you should use this setting: it will not affect the settings in your `media_manifest.csv` file. 
 		* `Preserve=Yes, Shelve=Yes, Publish=Yes` will make all files in your pre-assembly job available from the Purl as well as send them to preservation storage. Only use this setting if you know that the default settings will not be appropriate for your pre-assembly job, and that all files in the job should be made available online. If in doubt about whether to use this setting, please contact the Repository Manager.
-		
-* Once you have filled out the form and clicked the `Submit` button, a job will be created and will appear in the right-hand `Recent jobs` column.
-* Preassembly will send you an email when your job is complete.
-* You can also return to the Preassembly application and check the status by clicking on the link to the job.
+
+Once you have filled out the form and clicked the `Submit` button to start a Discovery report job, the job will begin to run created and will appear on the list in the right-hand `Recent jobs` column. Preassembly will send you an email when your job is complete. You can also return to the Preassembly application and check the status of your job by clicking on the link to the job. It is not necessary to keep the browser window open while the job runs.
+
+The duration of a discovery report job depends largely on the total number of files in the job: a job with fewer than one thousand files should finish within minutes. Jobs with many thousands of files will take longer to complete.
