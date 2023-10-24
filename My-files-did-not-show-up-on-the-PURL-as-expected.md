@@ -28,19 +28,6 @@ You have two options for overriding the defaults, depending on the needs of your
 - Option 2: you want some files to be on the Purl and others only to be in preservation
   - This situation is more complicated, but possible. You will need to run Preassembly with a [file manifest](https://github.com/sul-dlss/pre-assembly/wiki/Accessioning-complex-content) to provide these settings on a per-file basis.
 
-# My image is rotated incorrectly in the viewer but it looks right on my computer
-
-Some images have their orientation set using image metadata, rather than by rotating the image by changing the arrangement of the underlying pixels themselves. Many, if not all, image viewer applications read this image rotation flag correctly, with the result being that the image appears on your screen in the correct orientation. 
-
-Unfortunately, the SDR accessioning process does not currently apply this rotation flag when creating the copies of the image files that appear in the image viewer. (An [issue](https://github.com/sul-dlss/assembly-image/issues/37) has been filed to fix this.) If your images are not rotated correctly in the viewer, it is likely that their rotation is set via a metadata flag. 
-
-To resolve this issue, you will need to:
-
-- Rotate the files on your own computer using an option that rotates the image content itself, rather than just setting the metadata flag
-- Accession the object again with the modified files
-
-Note: when accessioning the rotated images, please be aware that the images in the public display may not be updated immediately. This is the result of image caching (this issue is addressed in the section below). If you have the option of renaming the rotated files, it is best to do so. This will ensure that the public display is updated immediately.
-
 # I submitted a new version of an image but the viewer is still showing the old version to the public
 
 When accessioning new versions of image or book content, you may find that it takes a long time for your files to be updated in the public display. If you find that:
@@ -64,3 +51,19 @@ Possible solutions:
   - use Argo to change the content type/resource type to "document"/"document" (if it only contains PDF) or "file"/"file" (if it contains a combination of file format types)
 - if the druid should contain image content (i.e. the submitted files are common image formats like JPG, TIFF, etc.) but no JP2 files were created for the viewer
  - please check your Preassembly settings and try again. You must choose "image" or "book" in Preassembly to have the JP2 copies created properly. If you still experience problems, please contact the Repository Manager or ask for help on the #dlss-aaas Slack channel.
+
+# My image is rotated incorrectly in the viewer but it looks right on my computer
+
+\[Note: as of 2023, we believe this issue has been fixed for newly deposited content but remediation may be necessary for older content.]
+
+Some images have their orientation set using image metadata, rather than by rotating the image by changing the arrangement of the underlying pixels themselves. Many, if not all, image viewer applications read this image rotation flag correctly, with the result being that the image appears on your screen in the correct orientation. 
+
+Unfortunately, the SDR accessioning process does not currently apply this rotation flag when creating the copies of the image files that appear in the image viewer. (An [issue](https://github.com/sul-dlss/assembly-image/issues/37) has been filed to fix this.) If your images are not rotated correctly in the viewer, it is likely that their rotation is set via a metadata flag. 
+
+To resolve this issue, you will need to:
+
+- Rotate the files on your own computer using an option that rotates the image content itself, rather than just setting the metadata flag
+- Accession the object again with the modified files
+
+Note: when accessioning the rotated images, please be aware that the images in the public display may not be updated immediately. This is the result of image caching (this issue is addressed in the section below). If you have the option of renaming the rotated files, it is best to do so. This will ensure that the public display is updated immediately.
+
