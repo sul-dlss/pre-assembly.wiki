@@ -16,7 +16,7 @@
   - [What Happens After My Job Completes?](https://github.com/sul-dlss/pre-assembly/wiki/After-Accessioning)
   - [My Job Seems to Be Taking A Really Long Time (like... days!)](https://github.com/sul-dlss/pre-assembly/wiki/My-Job-Seems-to-Be-Taking-A-Really-Long-Time)
   - [My files did not show up on the PURL as expected](https://github.com/sul-dlss/pre-assembly/wiki/My-files-did-not-show-up-on-the-PURL-as-expected)
-  - [Using preassembly for self-deposited content](https://github.com/sul-dlss/pre-assembly/wiki/Using-preassembly-for-%22self-deposit%22-content-(originating-from-H2))
+  - [Using preassembly for self-deposited content](https://github.com/sul-dlss/pre-assembly/wiki/Using-preassembly-for-"self-deposit"-content-(originating-from-H2))
 
 ***
 
