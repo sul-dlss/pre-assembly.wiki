@@ -20,7 +20,7 @@ Then:
 Once your content has been organized and staged, you are ready to run the Preassembly web application.
 
 - Go to the [Preassembly web application](https://sul-preassembly-prod.stanford.edu)
-- Fill out the deposit form
+- Fill out the deposit form. [[Instructions](https://github.com/sul-dlss/pre-assembly/wiki/The-Application-Interface)]
 - Run a "Discovery Report"
   - This report will analyze your content and manifests and check for possible errors that could cause the deposit to fail
 - Check the discovery report for errors
