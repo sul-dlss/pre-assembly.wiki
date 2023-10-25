@@ -1,6 +1,6 @@
 Any item that has already been accessioned into the SDR can be updated through Preassembly. This process is sometimes referred to as "reaccessioning." 
 
-The only requirements for updating items via Preassembly are that:
+The requirements for updating items via Preassembly are that:
 
 - the Preassembly user making the update must have permission to manage the item in Argo
 - the item must be in an "Accessioned" state - if the item is "Opened" or "In accessioning" it must be returned to an Accessioned state before running Preassembly
