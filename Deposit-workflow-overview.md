@@ -13,7 +13,7 @@ Then:
 
 - Organize your content into folders, with each folder representing the content for a single item
 - Create a manifest listing the druids and folders to be deposited. This is analogous to a shipping manifest and is used to route and track your deposit. [[Instructions](https://github.com/sul-dlss/pre-assembly/wiki/Creating-A-Manifest)]
-- Place the content in a location where the Preassembly application can access it. See "[Content staging](https://github.com/sul-dlss/pre-assembly/wiki/Content-Staging)] for detailed instructions.
+- Place the content in a location where the Preassembly application can access it. See "[Content staging](https://github.com/sul-dlss/pre-assembly/wiki/Content-Staging)" for detailed instructions.
 
 ### 3. Use the Preassembly web application to make your deposit
 
