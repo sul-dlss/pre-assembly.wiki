@@ -121,5 +121,6 @@ Media is for streaming media, specifically audio and video.
 
 - Content structure: Media
 - Processing configuration: Default
-- I have a file manifest: check the box: you must have a file_manifest.csv to accession media
+- I have a file manifest: check the box: 
+  - You must have a file_manifest.csv to accession media ([Instructions](https://github.com/sul-dlss/pre-assembly/wiki/Accessioning-complex-content))
 - Publish, preserve, shelve: Default
