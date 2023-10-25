@@ -63,3 +63,63 @@ Small Preassembly jobs, consisting of a few items and less than 1 GB of content,
 Once you have filled out the form and clicked the `Submit` button to start a Discovery report job, the job will begin to run created and will appear on the list in the right-hand `Recent jobs` column. Preassembly will send you an email when your job is complete. You can also return to the Preassembly application and check the status of your job by clicking on the link to the job. It is not necessary to keep the browser window open while the job runs.
 
 The duration of a discovery report job depends largely on the total number of files in the job: a job with fewer than one thousand files should finish within minutes. Jobs with many thousands of files will take longer to complete.
+
+## Typical settings for common types of content
+
+See Consul for more detailed descriptions of [SDR content types](https://consul.stanford.edu/display/SDRdocs/Content+types+and+resource+types+in+SDR).
+
+### Book
+
+- Content structure: Book (ltr) or Book (rtl) depending on if content is left-to-right or right-to-left
+- Processing configuration:
+  - Use "default" if you have one file per page
+  - Use "Group by filename" if you have multiple files per page (such as a TIFF and a PDF of the same page)
+  - Use "Group by filename with pre-existing OCR" if you have both images and OCR (in Alto format) for each page
+- I have a file manifest: leave unchecked unless you created a file_manifest.csv
+- Publish, preserve, shelve: Default
+
+### Document
+
+Document supports PDF files only.
+
+- Content structure: Document
+- Processing configuration: Default
+- I have a file manifest: leave unchecked unless you created a file_manifest.csv
+- Publish, preserve, shelve: Default
+
+### File
+
+File accepts all files, which will be shown as a file list.
+
+- Content structure: File
+- Processing configuration: Default
+- I have a file manifest: leave unchecked unless you created a file_manifest.csv
+- Publish, preserve, shelve: Default
+
+### Image
+
+- Content structure: Image
+- Processing configuration:
+  - Use "default" if you have one file per image
+  - Use "Group by filename" if you have multiple files per image (such as a TIFF and a PDF of the same page)
+  - Use "Group by filename with pre-existing OCR" if you have both images and OCR (in Alto format) for each image
+- I have a file manifest: leave unchecked unless you created a file_manifest.csv
+- Publish, preserve, shelve: Default
+
+### Map
+
+- Content structure: Map
+- Processing configuration:
+  - Use "default" if you have one file per image
+  - Use "Group by filename" if you have multiple files per image (such as a TIFF and a PDF of the same image)
+- I have a file manifest: leave unchecked unless you created a file_manifest.csv
+- Publish, preserve, shelve: Default
+
+### Media
+
+Media is for streaming media, specifically audio and video.
+
+- Content structure: Media
+- Processing configuration: Default
+- I have a file manifest: check the box: you must have a file_manifest.csv to accession media
+- Publish, preserve, shelve: Default
