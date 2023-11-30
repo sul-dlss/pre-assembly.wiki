@@ -73,8 +73,8 @@ dm421kp4744,dm421kp4744
 ```
 Contents of the file_manifest.csv
 ```
-object,filename,label,sequence,publish,preserve,shelve,resource_type
-dm421kp4744,birds-eye.jpg,"A bird's eye view of San Francisco",1,no,yes,no,image
+druid,resource_label,resource_type,sequence,filename,publish,shelve,preserve
+dm421kp4744,"A bird's eye view of San Francisco",image,1,birds-eye.jpg,no,no,yes
 ```
 For the Preassembly form, I chose the following settings:
 
