@@ -55,9 +55,10 @@ The required columns must be labeled exactly as below and are defined as follows
 - **shelve**: whether the file should be stored on the digital Stacks (yes/no)
 - **resource_type**: the type that should be given to the resource (note: as with the label, all files in the same resource should have the same resource_type)
 
-In addition, there is an optional column you can add.  It can be left off the `file_manifest.csv` if not needed, but if you do add this to the header of the csv, leave this field blank for all the files where you do not wish to assign a value.
+In addition, there are two optional columns you can add.  They can be left off the `file_manifest.csv` if not needed, but if you do add these columns to the header of the csv, leave these fields blank for all the files where you do not wish to assign a value.
 
-- **role**: A file in a resource can have a specified "role", with the allowed values of "transcription", "annotations", "derivative", or "master".  Any other values will be ignored.  This can be useful for OCR or Geo support.
+- **role**: A file in a resource can have a specified "role", with the allowed values of "transcription", "caption", "thumbnail", "annotations", "derivative", or "master".  Any other values will be ignored.  This can be useful for OCR or Geo support.
+- **language**: The language of the file. Must be in the BCP-47 format. (See the [Wikipedia page for IETF language tags](https://en.wikipedia.org/wiki/IETF_language_tag) for examples.)
 
 #### Checksums
 
@@ -108,14 +109,14 @@ Note that the `.md5` file is NOT listed in the `file_manifest.csv` but is found,
 A real-world example of a media_manifest matching https://purl.stanford.edu/mp830rp2787 is:
 
 ```csv
-druid,filename,resource_label,sequence,publish,preserve,shelve,resource_type
+druid,filename,resource_label,sequence,publish,preserve,shelve,resource_type,role
 mp830rp2787,mp830rp2787_SC1473_s2_Hayman_Warren_Video_pm.mov,"Video file",1,no,yes,no,video
 mp830rp2787,mp830rp2787_SC1473_s2_Hayman_Warren_Video_sl.mp4,"Video file",1,yes,yes,yes,video
-mp830rp2787,mp830rp2787_SC1473_s2_Hayman_Warren_Video_thumb.jp2,"Video file",1,yes,yes,yes,video
+mp830rp2787,mp830rp2787_SC1473_s2_Hayman_Warren_Video_thumb.jp2,"Video file",1,yes,yes,yes,video,thumbnail
 mp830rp2787,mp830rp2787_SC1473_s2_Hayman_Warren_Audio_pm.wav,"Audio file",2,no,yes,no,audio
 mp830rp2787,mp830rp2787_SC1473_s2_Hayman_Warren_Audio_sl.m4a,"Audio file",2,yes,yes,yes,audio
 mp830rp2787,mp830rp2787_SC1473_s2_Hayman_Warren_Release.pdf,"Release",3,no,yes,no,file
-mp830rp2787,mp830rp2787_SC1473_s2_Hayman_Warren_Transcript.pdf,"Transcript",4,yes,yes,yes,file
+mp830rp2787,mp830rp2787_SC1473_s2_Hayman_Warren_Transcript.pdf,"Transcript",4,yes,yes,yes,file,transcription
 ```
 
 In this example you can see that:
