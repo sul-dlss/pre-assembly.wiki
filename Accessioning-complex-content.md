@@ -58,7 +58,7 @@ The required columns must be labeled exactly as below and are defined as follows
 In addition, there are two optional columns you can add.  They can be left off the `file_manifest.csv` if not needed, but if you do add these columns to the header of the csv, leave these fields blank for all the files where you do not wish to assign a value.
 
 - **role**: A file in a resource can have a specified "role", with the allowed values of "transcription", "caption", "thumbnail", "annotations", "derivative", or "master".  Any other values will be ignored.  This can be useful for OCR or Geo support.
-- **language**: The language of the file. Must be in the BCP-47 format. (See the [Wikipedia page for IETF language tags](https://en.wikipedia.org/wiki/IETF_language_tag) for examples.)
+- **file_language**: The language of the file. Must be in the BCP-47 format. (See the [Wikipedia page for IETF language tags](https://en.wikipedia.org/wiki/IETF_language_tag) for examples.)
 
 #### Checksums
 
