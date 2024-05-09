@@ -14,7 +14,9 @@ At least one file in the object is empty. You can identify which file by checkin
 Note that if the content is expected to include an empty file - an exceptional situation, but possible - you can go ahead and run preassembly even if you see this error. However, the error is usually a sign that there is a problem with the file that should be resolved before accessioning.
 
 ### empty_object
-All of the object's files are empty.
+The druid's object folder has no files or all of the object's files are empty.
+
+It is permissible to have an item with no files. If this is what you intended, you may ignore this error and run preassembly. If not, check the folder. It's possible some files were never copied into the correct location.
 
 ### filename_no_extension
 At least one file has no extension (the extension is the part after the last period in the filepath, e.g. pdf or jp2). 
@@ -25,11 +27,20 @@ Note that this error message can be interpreted as a warning. Files are not requ
 The object must already be registered. This error will occur if you enter a value in the "druid" column on the `manifest.csv` that does not match an existing druid. One possible cause of this error is a typo in the druid column.
 
 ### missing_files
-Each object must have at least one file, and all files for the object must be readable. This error is a sign that either the object is missing files or that the files have been given permissions that prevent the Preassembly application from reading them. 
-  - If using a file manifest, the files sought are the files listed in the manifest
-  - If no file manifest was submitted, the files are found by checking the object folder
+This error means that the folder corresponding to the particular druid either:
 
-If the object has files in it but this error keeps occurring, please contact the Repository Manager as there may be a problem with the file permissions.
+  - has no files whatsoever
+  - is missing files listed on the file_manifest.csv (this error only occurs if you are using the file_manifest.csv)
+  - has files but the system can't read all of them (system-level permissions problem)
+
+It is permissible to have an item with no files. If this is what you intended, you may ignore this error and run preassembly. Otherwise, check for the following:
+
+  - Does the folder have files?
+  - Is every file you want to accession in the folder?
+
+If the answer to both questions is yes, and you are using a file_manifest.csv, check your manifest to see if it lists files that you did not mean to accession.
+
+If you are not using a file_manifest.csv and the folder has files in it, please contact the Repository Manager as there may be a problem with the file permissions.
 
 ## Errors That Only Occur When Using a File Manifest
 
