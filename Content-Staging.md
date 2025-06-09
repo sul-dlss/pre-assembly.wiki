@@ -141,7 +141,7 @@ Preassembly is integrated with multiple servers in the library, which means that
 
 - Departmental shared mount
   - Staff in certain departments have shared file storage mounts that are connected to Preassembly. These mounts are generally accessible from staff computers (personal or shared workstations) in those departments
-  - The full list of these storage mounts can be found on Consul at: [content mount paths](https://consul.stanford.edu/display/CollAcc/Content+Mount+Paths)
+  - The full list of these storage mounts can be found on Consul at: [content mount paths](https://consul.stanford.edu/spaces/SDR/pages/139636526/Content+Mount+Paths)
   - If you are a member of one of these departments and are unsure of how to use these mounts, please contact the Repository Manager
 - Globus
   - All staff can use Globus, which is a file transfer service managed by the library and the university
