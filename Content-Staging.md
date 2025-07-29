@@ -1,5 +1,3 @@
-## Staging Content
-
 "Staging" content is the process of organizing files for deposit. Depending on the volume and complexity of your data, and the specifics of your workflow, the staging process could consist of:
 
 - Copying folders and files to a shared mount using a file manager (such as the Mac's Finder or Windows' Explorer)
@@ -109,15 +107,7 @@ In this example, the folders with the files in them are named "Pamphlet 01" and 
 
 ### Creating the file_manifest.csv
 
-As noted above, the `file_manifest.csv` is an additional manifest file that lists every file in a deposit, in contrast to the `manifest.csv` which lists only the folders and items in a deposit. The `manifest.csv` file is adequate for deposits that make use of Preassembly's default settings for processing simple items, such as images, books, PDF documents, and files. The `manifest.csv` is not adequate for more complex processing where you need more granular control over how each file is treated. In those cases, a `file_manifest.csv` must be included in the deposit, as this file manifest contains instructions for how each file should be processed.
-
-Types of deposit where a file manifest is required:
-
-- Media deposits (audio and/or video) or deposits of other complex types of context (such as disk images) ([detailed instructions](https://github.com/sul-dlss/pre-assembly/wiki/Accessioning-complex-content))
-- Updates to existing objects where you are adding or modifying specific files ([detailed instructions](https://github.com/sul-dlss/pre-assembly/wiki/Updating-existing-items))
-- Anything else requiring customizing metadata, such as providing captions for images ([detailed instructions](https://github.com/sul-dlss/pre-assembly/wiki/Accessioning-images-with-captions-(labels))
-
-Detailed instructions for how to prepare file manifests for these scenarios are provided on their own wiki pages, linked from the list above or in the documentation sidebar.
+As noted above, the `file_manifest.csv` is an additional manifest file that lists every file in a deposit, in contrast to the `manifest.csv` which lists only the folders and items in a deposit. The `manifest.csv` file is adequate for deposits that make use of Preassembly's default settings for processing simple items, such as images, books, PDF documents, and files. The `manifest.csv` is not adequate for more complex processing where you need more granular control over how each file is treated. In those cases, a `file_manifest.csv` must be included in the deposit, containing instructions for how each file should be processed. See [more information about file manifests](https://github.com/sul-dlss/pre-assembly/wiki/Accessioning-complex-content).
 
 ### Manifest formatting guidelines
 
@@ -158,7 +148,7 @@ The choice of a staging location ultimately comes down to a number of factors:
 - If you have content on Google Drive, you should use Globus
 - If no other option works best for you, you can still use the Preassembly server
 
-### Using a departmental share
+#### Using a departmental share
 
 If you are member of one of the following departments, you may be able to use a departmental file share as a Preassembly staging source:
 
@@ -171,7 +161,7 @@ Due to the nature of file shares, the exact name of the share on your workstatio
 
 Once you've identified a staging location to use with Preassembly, the final steps for staging your content is to copy your files to the staging location, making sure that you follow the guidelines above regarding manifests and folder organization. You can of course organize your files after copying them to the staging location. The important point is that the files must be organized and present on a staging location before you can run Preassembly.
 
-### Using Globus
+#### Using Globus
 
 [Globus](https://globus.stanford.edu/) is a file transfer service that is available to anyone with an active Stanford SUNet ID. Similar to cloud file management services, Globus supports either uploading files using the browser or uploading files by installing a client application on your machine. Unlike commercial cloud services, the library's installation of Globus is managed by the library itself.
 
@@ -185,9 +175,9 @@ To use Globus with Preassembly, follow these steps:
   - Detailed descriptions of how to copy files into the Globus staging location will be documented on their own page
 3. Once your files have been staged in Globus, you are ready to move on to Preassembly
 
-### Using the Preassembly server
+#### Using the Preassembly server
 
-If neither a departmental share nor Globus will work for you, you have the option to connect directly to the Preassembly server. Doing so requires some familiarity with SFTP or command-line copying tools like `rsync`, and requires special configuration. [Instructions for connecting to Preassembly are available on Consul.](https://consul.stanford.edu/pages/viewpage.action?pageId=162890764)
+If neither a departmental share nor Globus will work for you, you have the option to connect directly to the Preassembly server. Doing so requires some familiarity with SFTP or command-line copying tools like `rsync`, and requires special configuration. See [instructions for connecting to Preassembly](https://consul.stanford.edu/spaces/SDR/pages/162890764/Accessing+Preassembly+application+and+server).
 
 Once on the Preassembly server:
 
