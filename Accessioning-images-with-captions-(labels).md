@@ -1,6 +1,6 @@
-By default, preassembly will assign generic labels to image content. These are the labels that appear in the contentMetadata and displayed in the online viewer as "Image 1", "Image 2", and so on. If you would like to add custom labels to images, you can accession them using a file manifest. The process is as follows:
+By default, Preassembly will assign generic labels to image content. These are the labels that appear in the contentMetadata and displayed in the online viewer as "Image 1", "Image 2", and so on. If you would like to add custom labels to images, you can accession them using a [file manifest](https://github.com/sul-dlss/pre-assembly/wiki/Accessioning-complex-content). The process is as follows:
 
-1. Stage your content as you would normally do for preassembly
+1. Stage your content as you would normally do for Preassembly
 2. Create the manifest.csv
 3. Create a file_manifest.csv in the same folder as the manifest.csv
 
@@ -13,16 +13,16 @@ The file_manifest.csv is where you will supply the captions for your images, und
 
 The data for each column should consist of the following:
 
-- druid: the druid of the object (NOTE: this must match the folder the content is in, i.e. object == druid in the regular manifest)
-- filename: the name of the file
-- resource_label: the caption for the image
-- sequence: This should be a number representing the order in which the image should appear within the druid (i.e. the first image listed has sequence '1')
-- publish: ("yes"/"no") whether the file should be listed on the Purl
-- preserve: ("yes"/"no") whether the file should be sent to preservation
-- shelve: ("yes"/"no") whether the file should be stored on Stacks (the server that makes files available to the public)
-- resource_type: the type of resource. For images, it should be "image". If you are combining image files with other file types in the same druid, such as PDFs or text files, choose "file".
+- `druid`: the druid of the object (NOTE: this must match the folder the content is in, i.e. object == druid in the regular manifest)
+- `filename`: the name of the file
+- `resource_label`: the caption for the image
+- `sequence`: This should be a number representing the order in which the image should appear within the druid (i.e. the first image listed has sequence '1')
+- `publish`: ("yes"/"no") whether the file should be listed on the Purl
+- `preserve`: ("yes"/"no") whether the file should be sent to preservation
+- `shelve`: ("yes"/"no") whether the file should be stored on Stacks (the server that makes files available to the public)
+- `resource_type`: the type of resource. For images, it should be "image". If you are combining image files with other file types in the same druid, such as PDFs or text files, choose "file".
 
-**Special note on choosing the publish/shelve/preserve settings**
+## Special note on choosing the publish/shelve/preserve settings
 
 The Stanford image viewer uses a format called JPEG2000 ("JP2" for short) to present images in high resolution with dynamic zoom options. Most images accessioned into SDR do not use JP2 as a preservation format, instead using more common formats such as TIFF, JPG, or PNG. When images are accessioned in these formats, a copy is made in JP2 format during accessioning specifically for use with the viewer. This automatically-generated copy is generally not sent to the preservation system as it can be re-generated from the preservation copy. 
 
@@ -30,7 +30,7 @@ Images accessioned as JP2 files are retained as JP2 files and do not trigger the
 
 What this means for the publish, shelve, and preserve settings:
 
-If your file is not a JP2 image:
+### If your file is not a JP2 image
 
 - preserve
   - always choose "yes" (on rare occasions you may not want a file to be preserved, but this would be unusual)
@@ -42,11 +42,11 @@ If your file is not a JP2 image:
 
 Behind the scenes, the automatically-generated JP2 images will be given the proper settings to display in the viewer.
 
-If your file is a JP2 image:
+### If your file is a JP2 image
 
 - Choose "yes" for all three settings. This will ensure that your images are both preserved and available in the viewer.
 
-**Example**
+## Example
 
 This example uses a single image file, named 'birds-eye.jpg' and a single druid, dm421kp4744. 
 
@@ -59,6 +59,7 @@ example/
 ├── file_manifest.csv
 └── manifest.csv
 ```
+
 The top-level folder is named "example". Within this folder are:
 
 - a subfolder named "dm421kp4744" and containing the image file
@@ -71,11 +72,14 @@ Contents of the manifest.csv:
 druid,object
 dm421kp4744,dm421kp4744
 ```
-Contents of the file_manifest.csv
+
+Contents of the file_manifest.csv:
+
 ```
 druid,resource_label,resource_type,sequence,filename,publish,shelve,preserve
 dm421kp4744,"A bird's eye view of San Francisco",image,1,birds-eye.jpg,no,no,yes
 ```
+
 For the Preassembly form, I chose the following settings:
 
 - Content structure: Image
