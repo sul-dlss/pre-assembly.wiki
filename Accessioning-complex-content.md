@@ -102,7 +102,7 @@ Note that the .md5 file is NOT listed in the file_manifest.csv, but the checksum
 * If you do not have a `sequence` of "1" in the first row after the header, content metadata will NOT be generated correctly, so put the files in sequentially when adding to the manifest.
 * Although you do not need to repeat the `resource_label` and `sequence` value for each file in the same resource, it is recommended that you do to avoid any unexpected problems. If you leave repeated `resource_label` and `sequence` values blank in following rows, the value in the `resource_label` column on the line starting the new resource will be used, and the value of the sequence will be assumed to be the same until is incremented.
 
-## Example
+## Examples
 A real-world example of a file manifest matching https://purl.stanford.edu/mp830rp2787 is:
 
 ```
@@ -142,6 +142,10 @@ In this example you can see that:
     * this PDF is the transcript and is available on the Purl and stored in preservation
 
 Note that this is only an example to describe how media accessioning works. Many combinations are possible, depending on the nature of your content. The media player requires at least one video or one audio resource but objects can be only video or only audio, and there can be more than one resource for each.
+
+For more examples, see the instructions for these specific scenarios:
+* Updates to existing objects where you are adding or modifying specific files ([detailed instructions](https://github.com/sul-dlss/pre-assembly/wiki/Updating-existing-items))
+* Anything else requiring customizing metadata, such as providing captions for images ([detailed instructions](https://github.com/sul-dlss/pre-assembly/wiki/Accessioning-images-with-captions-(labels))
 
 ## Accessioning content in batches
 Content can be accessioned in batches. For a batch of druids, the file_manifest.csv must have a line for each file to be accessioned. This list must correspond to the list of objects in the manifest.csv. Furthermore, the object folders must be named for the corresponding druids.
