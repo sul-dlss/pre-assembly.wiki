@@ -1,26 +1,26 @@
 ## Overview of the basic deposit workflow
 
-Make sure that you have the appropriate background knowledge and permissions as outlined in "[Getting Started](https://github.com/sul-dlss/pre-assembly/wiki/Getting-Started)".
+Make sure that you have the appropriate background knowledge and permissions as outlined in [Getting Started](https://github.com/sul-dlss/pre-assembly/wiki/Getting-Started).
 
 Then:
 
 ### 1. Gather a list of the druids (digital repository identifiers) for the items you will be depositing
 
-- If creating new items, register your content in Argo first in order to create the druids [see [Argo registration instructions](https://consul.stanford.edu/display/DLSSDOCS/Argo+-+Registration+Form+User+Documentation)]
-- If updating existing items, check Argo to make sure that they have the "Processing status" of "Accessioned" 
+- If creating new items, register your content in Argo first in order to create the druids (see [Argo registration instructions](https://consul.stanford.edu/spaces/SDR/pages/139654960/Filling+out+the+registration+form).
 
+- If updating existing items, check Argo to make sure that they have the "Processing status" of "Accessioned".
 ### 2. Organize your content for deposit
 
-- Organize your content into folders, with each folder representing the content for a single item. [[Instructions](https://github.com/sul-dlss/pre-assembly/wiki/Content-Staging#1-organizing-your-files)]
-- Create a manifest listing the druids and folders to be deposited. This is analogous to a shipping manifest and is used to route and track your deposit. [[Instructions](https://github.com/sul-dlss/pre-assembly/wiki/Content-Staging#2-creating-the-manifest-files)]
-- Place the content in a location where the Preassembly application can access it. [[Instructions](https://github.com/sul-dlss/pre-assembly/wiki/Content-Staging)]
+- [Organize your content into folders](https://github.com/sul-dlss/pre-assembly/wiki/Content-Staging#1-organizing-your-files), with each folder representing the content for a single item.
+- [Create a manifest](https://github.com/sul-dlss/pre-assembly/wiki/Content-Staging#2-creating-the-manifest-files) listing the druids and folders to be deposited. This is analogous to a shipping manifest and is used to route and track your deposit.
+- [Place the content in a location](https://github.com/sul-dlss/pre-assembly/wiki/Content-Staging) where the Preassembly application can access it.
 
 ### 3. Use the Preassembly web application to make your deposit
 
 Once your content has been organized and staged, you are ready to run the Preassembly web application.
 
 - Go to the [Preassembly web application](https://sul-preassembly-prod.stanford.edu)
-- Fill out the deposit form. [[Instructions](https://github.com/sul-dlss/pre-assembly/wiki/The-Application-Interface)]
+- Fill out the [deposit form](https://github.com/sul-dlss/pre-assembly/wiki/The-Application-Interface)
 - Run a "Discovery Report"
   - This report will analyze your content and manifests and check for possible errors that could cause the deposit to fail
 - Check the discovery report for errors
