@@ -88,7 +88,7 @@ If you have answered Yes to “Do you want to auto-generate OCR files for the im
 The staging directory is the location where you put your files and manifest. (See [instructions for content staging](https://github.com/sul-dlss/pre-assembly/wiki/Content-Staging).) This location can be either a Globus link or a directory path to a shared mount.
 * If your location is a directory path:
     * This will always take the form `/{storageMount}/{path to location of files and manifest}`.
-    * Your `{storageMount}` value **must** be in the pre-approved list ([see Consul](https://consul.stanford.edu/display/CollAcc/Content+Mount+Paths)).
+    * Your `{storageMount}` value **must** be in the pre-approved list ([see Consul](https://consul.stanford.edu/spaces/SDR/pages/139636526/Content+mount+paths)).
 * If your location is a Globus link:
     * Paste the link directly into the box.
     * If you are not sure how to find your link, [follow the instructions for copying a Globus link](https://github.com/sul-dlss/pre-assembly/wiki/Using-Globus-to-stage-files#copying-your-globus-link).
