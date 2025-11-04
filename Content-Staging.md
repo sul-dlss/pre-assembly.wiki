@@ -172,7 +172,7 @@ To use Globus with Preassembly, follow these steps:
   - It will also open a new browser tab showing that location.
   - Note: you may be prompted to allow popups from the Preassembly website in order to view the link
 2. Transfer files to the Globus location, making sure that you follow the guidelines above regarding manifests and folder organization
-  - Detailed descriptions of how to copy files into the Globus staging location will be documented on their own page
+  - Detailed descriptions of how to copy files into the Globus staging location are documented on their [own page](https://github.com/sul-dlss/pre-assembly/wiki/Using-Globus-to-stage-files)
 3. Once your files have been staged in Globus, you are ready to move on to Preassembly
 
 #### Using the Preassembly server
