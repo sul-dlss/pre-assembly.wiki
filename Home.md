@@ -1,3 +1,7 @@
+**This wiki is no longer being updated. Current Preassembly documentation can be found in [Consul](https://consul.stanford.edu/spaces/SDR/pages/1812791944/Preassembly).**
+
+
+
 ## Overview
 
 Welcome to the Preassembly Application!
